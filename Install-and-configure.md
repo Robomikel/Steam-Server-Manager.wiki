@@ -14,5 +14,6 @@
 6. ssm will install the server
 
 # configure
-1. Before installation - you change the default variables in config-default\\*-default.ps1 (*finding the game you wish to change the default vars)
-2. After installation - you can change some of the variables in <serverFolder>\\variables-*.ps1
+1. Before installation - change the default variables in config-default\\*-default.ps1 (*finding the game you wish to change the default vars)
+2. After installation -  change some of the variables in ```<serverFolder>```\\variables-*.ps1
+3. Settings - change some of the default settings in functions\\core_settings.ps1
