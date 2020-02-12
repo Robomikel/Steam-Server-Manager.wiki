@@ -5,7 +5,7 @@
 4. using PowerShell change directory to the ssm.ps1 ```cd path\to\ssm.ps1``` or ```set-location path\to\ssm.ps1```
 5. start ssm by running command ```./ssm.ps1 command ServerFolderName``` using a folder name you wish to identify the server.
 
-# configure
+# configure default Vars
 1. Before installation - change the default variables in config-default\\*-default.ps1 (*finding the game you wish to change the default vars)
 2. Settings - change some of the default settings in functions\\core_settings.ps1
 
@@ -18,5 +18,5 @@
 5. ssm will prompt for using anonymous login for steamcmd
 6. ssm will install the server
 
-# configure
+# configure ssm launch for server
 1. After installation -  change some of the variables in ```<serverFolder>```\\variables-*.ps1
