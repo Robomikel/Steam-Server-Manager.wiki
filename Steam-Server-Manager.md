@@ -82,6 +82,12 @@ Install miscreated server ```./ssm start misserver``` Start command will install
    * Natural Selection 2 Dedicated Server (4940) "ns2server" (optional server folder name)
    * Project CARS - Dedicated Server (332670) "pcserver" (optional server folder name)
    * Zombie Panic! Source Dedicated Server (17505) "zpsserver" (optional server folder name)
+   * Day of Dragons - Dedicated Server (1088320) "dayofdragonsserver" (optional server folder name)
+   * Days of War Dedicated Server (541790) "dowserver" (optional server folder name)
+   * Squad Dedicated Server (403240) "squadserver" (optional server folder name)
+   * Sniper Elite 4 Dedicated Server (568880) "se4server" (optional server folder name)
+   * Space Engineers Dedicated Server (298740) "seserver" (optional server folder name)
+   * PixARK Dedicated Server (824360)- “pixarkserver" (optional server folder name)
    -----
  # Features
  - Manage Steam server with features
@@ -147,14 +153,15 @@ Install miscreated server ```./ssm start misserver``` Start command will install
  
  
 - - - -  
- When creating a Schedule task to run Monitor script.
-- If using a user windows account. May need to add user to the "log on as batch job" to run the task under that account
+ When creating a Schedule task to run Monitor script in background.  
+ - If using a user windows account. May need to add user to the "log on as batch job" to run the task in background under that account  
+ https://danblee.com/log-on-as-batch-job-rights-for-task-scheduler/  
 - - - - 
  Does not install Dependencies like Visual C++ Redistributable   
  https://www.techpowerup.com/download/visual-c-redistributable-runtime-package-all-in-one/
  
  Does not install Dependencies like Direct X  
- https://www.microsoft.com/en-us/download/details.aspx?id=8109
+ https://www.microsoft.com/en-us/download/details.aspx?id=35
  
  Does not Forward ports   
  https://portforward.com/  
