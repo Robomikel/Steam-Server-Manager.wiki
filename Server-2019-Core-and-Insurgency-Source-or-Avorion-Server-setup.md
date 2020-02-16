@@ -11,7 +11,7 @@
 `#  set server name for previous client config`  
 `Rename-Computer -NewName INSSERVER -LocalCredential Administrator -PassThru`  
 `#  set server static IP`      
-`New-NetIPAddress  10.1.10.200 –PrefixLength 24 -DefaultGateway 10.1.10.1`   
+`New-NetIPAddress  1.1.1.2 –PrefixLength 24 -DefaultGateway 1.1.1.1`   
 `Set-DnsClientServerAddress -ServerAddresses 8.8.8.8`   
 
 `# start remote PS session as admin`   
