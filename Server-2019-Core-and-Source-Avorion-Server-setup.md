@@ -1,4 +1,4 @@
-`# Server 2019 Core and Insurgency Source Server setup`   
+`# Server 2019 Core and Source/Avorion Server setup`   
 
 `# client`   
 `winrm quickconfig`   
@@ -37,7 +37,9 @@
 
 `# start remote PS session as user`   
 `Enter-PSsession INSSERVER -credential insserver`   
-`# install ssm and install ins`   
+`# install ssm and install ins`
+# OR  
+`# install ssm and install avorion` 
 
 `# For ssm Monitor`   
 `# 1. As an Administrator of the server, go to Remote Server Manager -> Computer Management.  On the left expand "Services and Applications" and right click "WMI Control".  Go to "Properties".`   
