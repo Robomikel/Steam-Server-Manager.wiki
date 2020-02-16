@@ -24,7 +24,11 @@
 `Enable-NetFirewallRule -DisplayGroup "Remote Event Log Management" `   
 `Enable-NetFirewallRule -DisplayGroup "Windows Management Instrumentation (WMI)"`   
 `New-NetFirewallRule -DisplayName 'insserver' -Profile Domain, Public, Private -Direction Inbound -Action Allow -Protocol TCP -LocalPort 27015, 27005, 27020`   
-`New-NetFirewallRule -DisplayName 'insserver' -Profile Domain, Public, Private -Direction Inbound -Action Allow -Protocol UDP -LocalPort 27015, 27005, 27020`   
+`New-NetFirewallRule -DisplayName 'insserver' -Profile Domain, Public, Private -Direction Inbound -Action Allow -Protocol UDP -LocalPort 27015, 27005, 27020`
+
+`# ports for Avorion`   
+`New-NetFirewallRule -DisplayName 'avorion' -Profile Domain, Public, Private -Direction Inbound -Action Allow -Protocol TCP -LocalPort 27000, 27003, 27020,27021`   
+`New-NetFirewallRule -DisplayName 'avorion' -Profile Domain, Public, Private -Direction Inbound -Action Allow -Protocol UDP -LocalPort 27000, 27003, 27020,27021`      
 
 `# Install VCredist`   
 `# https://www.techpowerup.com/download/visual-c-redistributable-runtime-package-all-in-one/`   
