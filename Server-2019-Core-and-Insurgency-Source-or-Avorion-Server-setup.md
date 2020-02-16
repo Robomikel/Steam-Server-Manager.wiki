@@ -1,5 +1,5 @@
-`# Server core update will prevent source server from starting`
 `# Server 2019 Core and Insurgency Source/Avorion Server setup`   
+`# Server core update will prevent source server from starting`    
 
 `# client`   
 `winrm quickconfig`   
