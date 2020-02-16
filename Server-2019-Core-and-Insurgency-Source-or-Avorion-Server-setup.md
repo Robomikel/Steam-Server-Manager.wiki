@@ -1,4 +1,4 @@
-# Server core update will prevent source server from starting
+`# Server core update will prevent source server from starting`
 `# Server 2019 Core and Insurgency Source/Avorion Server setup`   
 
 `# client`   
