@@ -1,4 +1,4 @@
-`# Server 2019 Core and Source/Avorion Server setup`   
+`# Server 2019 Core and Insurgency Source/Avorion Server setup`   
 
 `# client`   
 `winrm quickconfig`   
