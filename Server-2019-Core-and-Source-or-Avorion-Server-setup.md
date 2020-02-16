@@ -38,7 +38,7 @@
 `# start remote PS session as user`   
 `Enter-PSsession INSSERVER -credential insserver`   
 `# install ssm and install ins`
-# OR  
+`# OR`   
 `# install ssm and install avorion` 
 
 `# For ssm Monitor`   
