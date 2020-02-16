@@ -9,7 +9,8 @@
 `Enable-PSRemoting -Force`   
 `winrm quickconfig`   
 `#  set server name for previous client config`  
-`Rename-Computer -NewName INSSERVER -LocalCredential Administrator -PassThru`   
+`Rename-Computer -NewName INSSERVER -LocalCredential Administrator -PassThru`  
+`#  set server static IP`      
 `New-NetIPAddress  10.1.10.200 –PrefixLength 24 -DefaultGateway 10.1.10.1`   
 `Set-DnsClientServerAddress -ServerAddresses 8.8.8.8`   
 
