@@ -9,16 +9,16 @@ Download, Extract, and Open PowerShell and Change Directory to ssm.ps1
 Server install in the location of ssm. before install change directory to the location you want the server.
 
 # Install SSM
-PS Commands 
+PS Commands   
 ```Invoke-WebRequest "https://github.com/Robomikel/Steam-Server-Manager/archive/master.zip" -O Steam-Server-Manager.zip```   
 ```Expand-Archive "Steam-Server-Manager.zip" "Steam-Server-Manager" ```   
-```Move-Item Steam-Server-Manager\Steam-Server-Manager-master\* Steam-Server-Manager\ ```   
-```Remove-Item Steam-Server-Manager\Steam-Server-Manager-master ```   
+```Copy-Item Steam-Server-Manager\Steam-Server-Manager-master\* Steam-Server-Manager\ -Force```   
+```Remove-Item Steam-Server-Manager\Steam-Server-Manager-master -Recurse -Force```   
 ```Set-Location Steam-Server-Manager```   
 
 Configure berfore install (optional):
 Find default config for game you wish to install
-Steam-Server-Manager\\config-default\\*_default.ps1
+Steam-Server-Manager```\config-default\*_default.ps1```
 Change any vars like port or server name.
 
 # Install Server
@@ -41,7 +41,7 @@ Install miscreated server ```./ssm start misserver``` Start command will install
  - Creates custom default config for server - if available
  # Server List 
    * Miscreated Server (302200) - "misserver" (optional server folder name) 
-   * 7 Days to Die server (294420) - "sdtdserver" (optional server folder name)  
+   * 7 Days to Die server (294420) - "7d2dserver" (optional server folder name)  
    * Insurgency Server (237410) - "insserver" (optional server folder name) 
    * Insurgency: Sandstorm Server (581330) - "inssserver" (optional server folder name) 
    * Rust server (258550) - "rustserver" (optional server folder name) 
@@ -53,7 +53,7 @@ Install miscreated server ```./ssm start misserver``` Start command will install
    * Conan Exiles Dedicated Server (443030) "ceserver" (optional server folder name)
    * The Forest Dedicated Server (556450) "forestserver" (optional server folder name)
    * Counter-Strike Global Offensive - Dedicated Server (740) "csgoserver" (optional server folder name)
-   * Left 4 Dead 2 - Dedicated Server (222860) "lfd2server" (optional server folder name)
+   * Left 4 Dead 2 - Dedicated Server (222860) "l4d2server" (optional server folder name)
    * Age of Chivalry Dedicated Server (17515)  "aocserver" (optional server folder name)
    * Team Fortress 2 Dedicated Server (232250) "tf2server" (optional server folder name)
    * Avorion - Dedicated Server (565060) "avorionserver" (optional server folder name)
@@ -84,10 +84,22 @@ Install miscreated server ```./ssm start misserver``` Start command will install
    * Zombie Panic! Source Dedicated Server (17505) "zpsserver" (optional server folder name)
    * Day of Dragons - Dedicated Server (1088320) "dayofdragonsserver" (optional server folder name)
    * Days of War Dedicated Server (541790) "dowserver" (optional server folder name)
+   * SCP: Secret Laboratory Dedicated Server (996560) "scpserver" (optional server folder name)
    * Squad Dedicated Server (403240) "squadserver" (optional server folder name)
    * Sniper Elite 4 Dedicated Server (568880) "se4server" (optional server folder name)
    * Space Engineers Dedicated Server (298740) "seserver" (optional server folder name)
    * PixARK Dedicated Server (824360)- “pixarkserver" (optional server folder name)
+   * Call of Duty: Modern Warfare 3 - Dedicated Server (42750)- "cod3mwserver" (optional server folder name)
+   * Minecraft Bedrock Edition - Dedicated Server (11421000) - "mcbrserver" (optional server folder name)
+   * Minecraft Java Edition - Dedicated Server (11500000) - "mcserver" (optional server folder name)
+   * caspa Dedicated Server (667230) - "caspaserver" (optional server folder name)
+   * Empires Dedicated Server (460040) - "emserver" (optional server folder name)
+   * Stationeers Dedicated Server (600760) - "stationeersserver" (optional server folder name)
+   * rFactor 2 Dedicated Server (400300) - "rFactor2server" (optional server folder name)
+   * Vanguard: Normandy 1944 Dedicated Server (1017070) - "vanguardserver" (optional server folder name)
+   * Lambda Wars Dedicated Server (319060) - "lambdawarsserver" (optional server folder name)
+   * Iron Armada Dedicated Server (770340) - "ironarmada" (optional server folder name)
+   * Medieval Engineers Dedicated Server (367970) - "meserver" (optional server folder name)
    -----
  # Features
  - Manage Steam server with features
@@ -132,9 +144,9 @@ Install miscreated server ```./ssm start misserver``` Start command will install
   - ```./ssm details <serverFolder>``` - outputs host and server details.
 
 # Configure
-- change default variables in \\config-default\\*_default.ps1
-- After install can edit \\ServerFolder\\variables-$server.ps1 to change launch vars or edit Launch Params.
-- \\functions\\core_settings.ps1 disable some of the default features. 
+- change default variables in ```\config-default\*_default.ps1```
+- After install can edit ```\ServerFolder\variables-*.ps1``` to change launch vars or edit Launch Params.
+- ```\functions\core_settings.ps1``` disable some of the default features. 
 
 
 # Mod
@@ -163,6 +175,9 @@ Install miscreated server ```./ssm start misserver``` Start command will install
  Does not install Dependencies like Direct X  
  https://www.microsoft.com/en-us/download/details.aspx?id=35
  
+ Does not install Dependencies like Java   
+ https://www.java.com/en/download/   
+
  Does not Forward ports   
  https://portforward.com/  
  
