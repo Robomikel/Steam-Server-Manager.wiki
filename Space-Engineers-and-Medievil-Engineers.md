@@ -1,0 +1,1 @@
+Still working on An initial install solution. If the server does not startup. Launch the Admin tool and change an setting, Save and Start. This will generate an XML cfg. Afterward. You can use SSM. 
