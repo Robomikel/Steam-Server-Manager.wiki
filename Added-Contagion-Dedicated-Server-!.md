@@ -1,0 +1,1 @@
+To match the recent update for Contagion. Added Contagion to SSM. Enjoy!
