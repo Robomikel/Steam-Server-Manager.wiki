@@ -1,24 +1,25 @@
-# Steam-Server-Manager
-
+# Steam Server Manager
+![Details Command](https://github.com/Robomikel/Steam-Server-Manager/blob/master/Steam-Server-Manager.JPG)
 PowerShell Steam Server Manager
 - Install and Manage Steam Servers with Powershell.
 
-
+ 
 Install Any location:
 Download, Extract, and Open PowerShell and Change Directory to ssm.ps1
 Server install in the location of ssm. before install change directory to the location you want the server.
 
 # Install SSM
 PS Commands   
+```[System.Net.ServicePointManager]::SecurityProtocol = [System.Net.SecurityProtocolType]::Tls12;```   
 ```Invoke-WebRequest "https://github.com/Robomikel/Steam-Server-Manager/archive/master.zip" -O Steam-Server-Manager.zip```   
 ```Expand-Archive "Steam-Server-Manager.zip" "Steam-Server-Manager" ```   
-```Copy-Item Steam-Server-Manager\Steam-Server-Manager-master\* Steam-Server-Manager\ -Force```   
+```Copy-Item Steam-Server-Manager\Steam-Server-Manager-master\* Steam-Server-Manager\ -Recurse -Force```   
 ```Remove-Item Steam-Server-Manager\Steam-Server-Manager-master -Recurse -Force```   
 ```Set-Location Steam-Server-Manager```   
 
 Configure berfore install (optional):
 Find default config for game you wish to install
-Steam-Server-Manager```\config-default\*_default.ps1```
+```\Steam-Server-Manager\config-default\*_default.ps1```
 Change any vars like port or server name.
 
 # Install Server
@@ -28,8 +29,7 @@ If Optional name is used, will grab APP ID
 
 Example          
 Install miscreated server ```./ssm install misserver```   
-or  
-Install miscreated server ```./ssm start misserver``` Start command will install and start server  
+
 
 ```./ssm <command> <serverFolder>```
  - Creates Server Folder Named ```<serverFolder>``` and starts install
@@ -97,11 +97,22 @@ Install miscreated server ```./ssm start misserver``` Start command will install
    * Stationeers Dedicated Server (600760) - "stationeersserver" (optional server folder name)
    * rFactor 2 Dedicated Server (400300) - "rFactor2server" (optional server folder name)
    * Vanguard: Normandy 1944 Dedicated Server (1017070) - "vanguardserver" (optional server folder name)
-   * Lambda Wars Dedicated Server (319060) - "lambdawarsserver" (optional server folder name)
    * Iron Armada Dedicated Server (770340) - "ironarmada" (optional server folder name)
    * Medieval Engineers Dedicated Server (367970) - "meserver" (optional server folder name)
+   * Stormworks Dedicated Server (1247090) - "swserver" (optional server folder name)
+   * Memories of Mars - Dedicated Server (897590) - "momserver" (optional server folder name)
+   * Unturned Dedicated Server (1110390) - "unturnedserver" (optional server folder name)
+   * Serious Sam Classics: Revolution Dedicated Server (299310) - "sscrserver" (optional server folder name)
+   * Colony Survival Dedicated Server (748090) - "csserver" (optional server folder name)
+   * Space Impossible (1222650) - "siserver" (optional server folder name)
+   * Primal Carnage: Extinction Dedicated Server (336400) - "pcedserver" (optional server folder name)
+   * Blackwake Dedicated Server (423410) - "bwserver" (optional server folder name)
+   * Contagion Dedicated Server (238430) - "contagion" (optional server folder name)  
+   * Onset Dedicated Server (1204170) - "contagion" (optional server folder name)
+   * Wreckfest Dedicated Server (361580) - "wfserver" (optional server folder name)  
+   
    -----
- # Features
+ # Features  
  - Manage Steam server with features
    * install steam server
    * starting server 
@@ -113,8 +124,9 @@ Install miscreated server ```./ssm start misserver``` Start command will install
    * backup server files
    * get details from host and server
    * monitor server process
-   * console and steamer logging
+   * console and steamer logging - server console log to pastebin.
    * sourcemod/metamod and oxide install
+   * Steam Workshop install
    * Rcon to server (MCRcon supported servers)
    * Daily AutoRestart server process 
    * send discord alerts - backup - monitor - update 
@@ -129,25 +141,25 @@ Install miscreated server ```./ssm start misserver``` Start command will install
  - ```./ssm Stop <serverFolder>``` - stop process server
  - ```./ssm restart <serverFolder>``` - stops and starts process for server]
  - ```./ssm validate <serverFolder>``` - Validate App ID files
- - ```./ssm check <serverFolder>``` - checks process server
+ - ```./ssm monitor <serverFolder>``` - checks process server and starts if need with Discord Alert
  - ```./ssm update <serverFolder>``` - updates App ID, with  Discord alert. Stop server as needed, can be disabled in settings
   - ```./ssm ForceUpdate <serverFolder>``` - updates App ID. Force server stop and update
  - ```./ssm backup <serverFolder>``` - Creates zip folder of server files in backups folder, with  Discord alert. purge backups over specfic count. (Downloads portable 7Zip)
- - ```./ssm monitor <serverFolder>``` - Creates Scheduled Task to start server if off, with  Discord alert
-  - ```./ssm ModInstall <serverFolder>```  - Install Sourcemod or Oxide for specified servers
-
- - ```./ssm discord <serverFolder>``` -  * Discord Alert * -command will send test alert. requires Discord webhook
+ - ```./ssm monitor-job <serverFolder>``` - Creates Scheduled Task to monitor server
+  - ```./ssm Mod-Install <serverFolder>```  - Install Sourcemod or Oxide for specified servers
+  - ```./ssm ws-Install <serverFolder>```  - Workshop Install
+ - ```./ssm discord <serverFolder>``` -  * Discord Alert * -command will send test alert. requires Discord webhook in ```\functions\core_settings.ps1```
  - ```./ssm AutoRestart <serverFolder>``` - Creates Scheduled Task for Daily Auto Restart
  - ```./ssm MCRcon <serverFolder>``` - Uses MCRcon. Rcon to server (Downloads MCRcon)
- - ```./ssm gamedig <serverFolder>``` -  runs gamedig on server (Downloads  NodeJS and installs Gamedig)
+ - ```./ssm query <serverFolder>``` -  runs gamedig on server (Downloads  NodeJS and installs Gamedig)
  - ```./ssm SSM update``` -  Downloads and overwrites ssm github files
   - ```./ssm details <serverFolder>``` - outputs host and server details.
 
 # Configure
 - change default variables in ```\config-default\*_default.ps1```
 - After install can edit ```\ServerFolder\variables-*.ps1``` to change launch vars or edit Launch Params.
-- ```\functions\core_settings.ps1``` disable some of the default features. 
-
+- ```\functions\core_settings.ps1``` change some of the default features. Discord Webhook Goes here.
+- Server console log to pastebin ```\functions\core_pastebin.ps1 ``` (dev key and creds in core_pastebin.ps1. core_settings.ps1 to enable)
 
 # Mod
  * Insurgency - option for sourcemod and Meta Mod install
@@ -156,6 +168,8 @@ Install miscreated server ```./ssm start misserver``` Start command will install
  * Left 4 Dead 2 - Dedicated Server - option for sourcemod and Meta Mod install
  * Sourcemod and Oxide for other supported games available
 
+# Steam Workshop install
+* advanced configuration in *_default.ps1 (see Space Engineers for example)
  
 # MCRcon
  * MCRcon Download and Install
@@ -184,7 +198,17 @@ Install miscreated server ```./ssm start misserver``` Start command will install
  Does not open ports on firewall  
  https://www.tomshardware.com/news/how-to-open-firewall-ports-in-windows-10,36451.html
 - - - - 
- # MCRCON
+# Oxide
+https://umod.org/
+# SourceMod
+https://www.sourcemod.net/
+# Metamod:Source
+https://www.sourcemm.net/
+# Rust Admin
+https://www.rustadmin.com/
+# Miscreated Rcon Tool
+https://github.com/csprance/MisRCON/releases
+# MCRCON
 https://github.com/Tiiffi/mcrcon
 # GameDig
 https://github.com/sonicsnes/node-gamedig
@@ -192,4 +216,8 @@ https://github.com/sonicsnes/node-gamedig
 Game server configs from
 https://github.com/GameServerManagers
  "open source, open mind"
+# PS Discord
+https://github.com/EvotecIT/PSDiscord
+# PS SharedGoods
+https://github.com/EvotecIT/PSSharedGoods 
 
