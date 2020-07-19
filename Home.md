@@ -2,7 +2,7 @@
 
 [Installing SSM](https://github.com/Robomikel/Steam-Server-Manager/wiki/How-To-Install-Steam-Server-Manager)  
 [Configure Default Variables before Game Server install]()  
-[Install your first Dedicated Server with SSM]()  
+[Install your first Dedicated Server with SSM](https://github.com/Robomikel/Steam-Server-Manager/wiki/Install-your-first-Dedicated-Server-with-SSM)  
 
 Basic operations 
 
