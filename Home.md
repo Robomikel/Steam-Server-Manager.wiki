@@ -6,6 +6,8 @@
 
 :pushpin: [Install your first Dedicated Server with SSM](https://github.com/Robomikel/Steam-Server-Manager/wiki/Install-your-first-Dedicated-Server-with-SSM)  
 
+:pushpin: [Changing Per instance variables]()
+
 :pushpin: [Basic operations](https://github.com/Robomikel/Steam-Server-Manager/wiki/Basic-Operations) 
 
 Discord Alert and Monitoring 
