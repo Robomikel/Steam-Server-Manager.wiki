@@ -9,5 +9,6 @@
 :pushpin: [Changing Per instance variables](https://github.com/Robomikel/Steam-Server-Manager/wiki/Changing-Per-instance-variables)
 
 :pushpin: [Basic operations](https://github.com/Robomikel/Steam-Server-Manager/wiki/Basic-Operations) 
+:pushpin: [SSM Settings ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Basic-Operations) 
 
 Discord Alert and Monitoring 
