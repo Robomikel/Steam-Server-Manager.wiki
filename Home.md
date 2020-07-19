@@ -1,4 +1,4 @@
-Welcome to the Steam-Server-Manger wiki!
+# Welcome to the Steam-Server-Manger wiki!
 
 [Installing SSM](https://github.com/Robomikel/Steam-Server-Manager/wiki/How-To-Install-Steam-Server-Manager)
 
