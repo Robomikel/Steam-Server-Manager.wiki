@@ -1,0 +1,1 @@
+Now that you have SSM files downloaded and Extracted. You can now run the SSM install command. Using the shortname from Homepage or Data\servers.csv
