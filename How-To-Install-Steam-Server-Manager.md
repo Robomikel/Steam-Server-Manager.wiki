@@ -13,4 +13,5 @@ Set-Location Steam-Server-Manager
 
  OR
 
- Download .zip file from Home
+ Download .zip file from Home page https://github.com/Robomikel/Steam-Server-Manager/archive/master.zip 
+ You may need to right-click .zip and check the box for un-block file before extracting. 
