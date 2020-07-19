@@ -8,10 +8,10 @@ Example:
 
 
 **Before**  
-`#                            Server Launch Params `
+`#                            Server Launch Params `  
 `$global:launchParams        = @("${executable} ${defaultmap}?Scenario=${scenario}?MaxPlayers=${maxplayers}?Lighting=${lighting} -Port=${port} -QueryPort=${queryport} -log")`
 
 
 **After**  
-`#                            Server Launch Params `
+`#                            Server Launch Params `  
 `$global:launchParams        = @("${executable} ${defaultmap}?Scenario=${scenario}?MaxPlayers=${maxplayers}?Lighting=${lighting} -Port=${port} -QueryPort=${queryport} -log -Mods ModDownloadTravelTo=TORO?Scenario=Scenario_TORO_Checkpoint_Security?Lighting=Night")`
