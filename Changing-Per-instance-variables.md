@@ -5,9 +5,13 @@ Example:
 
 Here you will see the variables used by SSM and the Launch Params. **Edit Carefully**. You can add commands to the launch params. Make sure anything that is added is inside the last quote. 
 Example:  
-Before  
+
+
+**Before**  
 `#                            Server Launch Params `
 `$global:launchParams        = @("${executable} ${defaultmap}?Scenario=${scenario}?MaxPlayers=${maxplayers}?Lighting=${lighting} -Port=${port} -QueryPort=${queryport} -log")`
-After
+
+
+**After**  
 `#                            Server Launch Params `
 `$global:launchParams        = @("${executable} ${defaultmap}?Scenario=${scenario}?MaxPlayers=${maxplayers}?Lighting=${lighting} -Port=${port} -QueryPort=${queryport} -log -Mods ModDownloadTravelTo=TORO?Scenario=Scenario_TORO_Checkpoint_Security?Lighting=Night")`
