@@ -1,5 +1,16 @@
 How to Install SSM: 
 
-  Using PowerShell Commands. Open Powershell, which is built into Windows. Version 5 with Windows 10. You can also download PowerShell Windows 7 from github.com/PowerShell/PowerShell and install it as a side by side installer. 
+  Using PowerShell Commands. Open Powershell, which is built into Windows. Version 5 with Windows 10. You can also download PowerShell 7 from github.com/PowerShell/PowerShell and install it as a side by side installer.    
  
-  PowerShell 
+  ```
+[System.Net.ServicePointManager]::SecurityProtocol = [System.Net.SecurityProtocolType]::Tls12;
+Invoke-WebRequest "https://github.com/Robomikel/Steam-Server-Manager/archive/master.zip" -O Steam-Server-Manager.zip
+Expand-Archive "Steam-Server-Manager.zip" "Steam-Server-Manager"
+Copy-Item Steam-Server-Manager\Steam-Server-Manager-master\* Steam-Server-Manager\ -Recurse -Force
+Remove-Item Steam-Server-Manager\Steam-Server-Manager-master -Recurse -Force
+Set-Location Steam-Server-Manager
+```   
+
+ OR
+
+ Download .zip file from Home
