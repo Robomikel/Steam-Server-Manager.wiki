@@ -2,6 +2,7 @@ How to Install SSM:
 
   Using PowerShell Commands. Open Powershell, which is built into Windows. Version 5 with Windows 10. You can also download PowerShell 7 from github.com/PowerShell/PowerShell and install it as a side by side installer.  
   This method does not require to un-block or extract. "Ready to start" ./ssm commands. 
+  Copy and Paste install PowerShell console. Make sure you are in the directory you wish to install SSM and Game Servers. 
 PS Commands: 
  
   ```
