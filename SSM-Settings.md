@@ -1,4 +1,4 @@
- To change some of the default Features about SSM. Such as console Text Color, Check Update, and Auto Update on Start. As Well as Several other Features. Locate `Steam-Server-Manager\functions\core_settings.ps1`.  Here you will find Settings or Features you can Enable and Disable by changing the Variable from `on `to `off`. 
+ To change some of the default Features about SSM. Such as console Text Color, Check Update, and Auto Update on Start. As Well as Several other Features. Locate `Steam-Server-Manager\functions\core_settings.ps1`. You can take a look at it [here](https://github.com/Robomikel/Steam-Server-Manager/blob/master/functions/core_settings.ps1). You will find Settings or Features you can Enable and Disable by changing the Variable from `on` to `off`. 
 
  Some of the Settings require a value. Like the Max mount of Backups to keep before deleting the oldest. The default is 2. You can change to any numbered value you would like. As well as the log counts. 
 
