@@ -3,3 +3,5 @@
 > The command does not need any dependencies to run and should be working after SSM is installed.   
 
 > This command is different from the query command, which uses Nodejs and GameDig. which will get you details about settings on the server.  
+
+> You can also view the number of backups and if the monitor-job or AutoRestart is installed.
