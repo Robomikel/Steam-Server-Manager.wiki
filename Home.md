@@ -10,6 +10,6 @@
 
 :pushpin: [Basic operations](https://github.com/Robomikel/Steam-Server-Manager/wiki/Basic-Operations)  
 
-:pushpin: [SSM Settings](https://github.com/Robomikel/Steam-Server-Manager/wiki/Basic-Operations) 
+:pushpin: [SSM Settings](https://github.com/Robomikel/Steam-Server-Manager/wiki/SSM-Settings) 
 
 Discord Alert and Monitoring 
