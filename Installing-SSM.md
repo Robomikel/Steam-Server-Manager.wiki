@@ -23,5 +23,3 @@ Set-Location Steam-Server-Manager
  open PowerShell and change directory to were you would like SSM and servers to be installed ```cd G:\Some\Path``` 
  Then you are ready to start SSM commands once you are in "Steam-Server-Manager" folder. 
  All Games, Backups, and Files will be installed in this folder. 
-
-> Running this command will check for steamcmd. If it's the first time or steamcmd is missing. It will download steamcmd from steam and extract.
