@@ -14,6 +14,6 @@
 
 :pushpin: [Monitor command](https://github.com/Robomikel/Steam-Server-Manager/wiki/Monitor-Command) 
 
-:pushpin: [Update command](https://github.com/Robomikel/Steam-Server-Manager/wiki/Monitor-Command) 
+:pushpin: [Update command](https://github.com/Robomikel/Steam-Server-Manager/wiki/Update-Command) 
 
 Discord Alert and Monitoring 
