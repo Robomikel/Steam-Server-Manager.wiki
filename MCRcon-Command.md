@@ -1,0 +1,7 @@
+  The McRcon command will use MCRcon to try to connect to the server. Using the IP, Port, and Rcon Password from the `Variables-<ServerFolder>.ps1` located in the game server root folder. If the connection fails you can try using the private IP to connect to the server. You can change this in the `core_setttings.ps1` by changing the variable to `on`. 
+ 
+`    #                               Use private IP for Query and mcrcon`  
+    `$global:Useprivate              = "off"`
+
+
+> Running this command will download and install MCRcon from GitHub the first time or if it cannot locate the mcrcon.exe 
