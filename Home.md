@@ -1,1 +1,23 @@
-Welcome to the Steam-Server-Manager wiki!
+## Welcome to the Steam-Server-Manger wiki! :boom:
+
+:pushpin: [Installing SSM](https://github.com/Robomikel/Steam-Server-Manager/wiki/Installing-SSM)  
+
+:pushpin: [Configure Default Variables before Game Server install](https://github.com/Robomikel/Steam-Server-Manager/wiki/Configure-Default-Variables-before-Game-Server-install)  
+
+:pushpin: [Install your first Dedicated Server with SSM](https://github.com/Robomikel/Steam-Server-Manager/wiki/Install-your-first-Dedicated-Server-with-SSM)  
+
+:pushpin: [Changing Per instance variables](https://github.com/Robomikel/Steam-Server-Manager/wiki/Changing-Per-instance-variables)
+
+:pushpin: [Command Basics](https://github.com/Robomikel/Steam-Server-Manager/wiki/Basic-Operations)  
+
+:pushpin: [SSM Settings](https://github.com/Robomikel/Steam-Server-Manager/wiki/SSM-Settings) 
+
+:pushpin: [Monitor command](https://github.com/Robomikel/Steam-Server-Manager/wiki/Monitor-Command) 
+
+:pushpin: [Update command](https://github.com/Robomikel/Steam-Server-Manager/wiki/Update-Command)
+
+:pushpin: [Backup command](https://github.com/Robomikel/Steam-Server-Manager/wiki/Backup-Command) 
+
+:pushpin: [Discord Alert](https://github.com/Robomikel/Steam-Server-Manager/wiki/Discord-Alert) 
+
+:pushpin: [Details command](https://github.com/Robomikel/Steam-Server-Manager/wiki/Details-command) 
