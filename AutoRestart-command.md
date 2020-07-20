@@ -3,5 +3,5 @@
   **Run Task Whether the user is logged on or not?**  
  Default is N for foreground
 
-The will create a restart task at 6:00 AM system time.  
+This will create a restart task at 6:00 AM system time.  
   **Input AutoRestart Time. ie 3am:** `6am` 
