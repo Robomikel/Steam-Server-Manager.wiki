@@ -12,4 +12,6 @@
 
 :pushpin: [SSM Settings](https://github.com/Robomikel/Steam-Server-Manager/wiki/SSM-Settings) 
 
+:pushpin: [Monitor command](https://github.com/Robomikel/Steam-Server-Manager/wiki/SSM-Settings) 
+
 Discord Alert and Monitoring 
