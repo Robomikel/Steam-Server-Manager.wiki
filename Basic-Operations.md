@@ -8,5 +8,7 @@ In place of the serverFolder name. Use the Shortname that you used to install th
 Example:  
 `./ssm <command> <serverFolder>`  
 `./ssm start <serverFolder>`  
-`./ssm start sdtdserver`  
-`./ssm start insserver`  
+`./ssm stop sdtdserver`  
+`./ssm restart insserver`  
+
+>  Stopping the server will disable the monitor job and starting will re-enable it.
