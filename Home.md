@@ -22,4 +22,4 @@
 
 :pushpin: [Details command](https://github.com/Robomikel/Steam-Server-Manager/wiki/Details-command) 
 
-:pushpin: [MCRcon command](https://github.com/Robomikel/Steam-Server-Manager/wiki/Details-command) 
+:pushpin: [MCRcon command](https://github.com/Robomikel/Steam-Server-Manager/wiki/MCRcon-Command) 
