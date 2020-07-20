@@ -1,0 +1,7 @@
+ The Monitor Command will check to see if the server process is running. `./ssm monitor <serverFolder>` or `./ssm monitor insserver`. This is good for testing the command or just to see how it works. Checks to see if server is running, if not will start the server.
+
+ The Monitor-job command will actually install a scheduled task that uses the monitor command. `./ssm monitor <ServerFolder>` or `./ssm monitor-job sdtdserver`. You will have the option to run a task when the user is logged in or not. The task is set to run every 5 minutes.
+
+ > Selecting the Default N. Will run task in the foreground. This means you will see a PowerShell window pop open every 5 minutes and will not run if you log out or not logged in.
+
+ > Selecting Y. Will prompt for a Username and Password for the user that is currently logged in. It will run the task in the background and you will not see the window pop open. It will also run the server in the background as well. 
