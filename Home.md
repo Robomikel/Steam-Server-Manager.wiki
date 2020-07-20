@@ -16,4 +16,4 @@
 
 :pushpin: [Update command](https://github.com/Robomikel/Steam-Server-Manager/wiki/Update-Command) 
 
-:pushpin: [Discord Alert](https://github.com/Robomikel/Steam-Server-Manager/wiki/Update-Command) 
+:pushpin: [Discord Alert](https://github.com/Robomikel/Steam-Server-Manager/wiki/Discord-Alert) 
