@@ -3,3 +3,5 @@
  Some of the Settings require a value. Like the Max mount of Backups to keep before deleting the oldest. The default is 2. You can change to any numbered value you would like. As well as the log counts. 
 
  Others will have a note next to them, of what it can be changed to. Like the console text color. 
+
+> core_settings.ps1 will now be copied to Steam-Server-Manager\custom_settings.ps1 on first run. Local settings can be changed here and will not be overwritten during updates. 
