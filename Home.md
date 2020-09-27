@@ -24,6 +24,8 @@
 
 :pushpin: [Details command](https://github.com/Robomikel/Steam-Server-Manager/wiki/Details-command) 
 
+:pushpin: [Query command](https://github.com/Robomikel/Steam-Server-Manager/wiki/Query-Command---(Gamedig))
+
 :pushpin: [MCRcon command](https://github.com/Robomikel/Steam-Server-Manager/wiki/MCRcon-Command) 
 
 :pushpin: [AutoRestart command](https://github.com/Robomikel/Steam-Server-Manager/wiki/AutoRestart-command) 
