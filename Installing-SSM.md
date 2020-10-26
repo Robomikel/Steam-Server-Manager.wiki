@@ -1,7 +1,7 @@
 How to Install SSM: 
 
  1. Open Powershell, which is built into Windows. Version 5 with Windows 10. You can also download PowerShell 7 from github.com/PowerShell/PowerShell and install it as a side by side installer.  
->This method does not require to un-block or extract. "Ready to start" ./ssm commands. 
+>Windows 10 may require to unblock Downloaded files.in the Directoy Use ```gci -r | Unblock-File``` command and extract. "Ready to start" ./ssm commands. 
 
 
 2. Copy and Paste below commands into PowerShell console. Make sure you are in the directory you wish to install SSM and Game Servers. `cd G:\server\`  
