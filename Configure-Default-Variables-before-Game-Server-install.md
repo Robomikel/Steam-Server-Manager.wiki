@@ -1,4 +1,4 @@
-After installing SSM. You can go to `Steam-Server-Manager\config-default\` and look for the default install variables script. If you are not sure of the name. You can check the [serverlist.csv](https://github.com/Robomikel/Steam-Server-Manager/blob/master/data/serverlist.csv) and find the game and check the Default-Config column.  
+After installing SSM. You can go to `Steam-Server-Manager\config-local\` and look for the default install variables script. If you are not sure of the name. You can check the [serverlist.csv](https://github.com/Robomikel/Steam-Server-Manager/blob/master/data/serverlist.csv) and find the game and check the Default-Config column.  
   Example:
    `7days2die_defaut.ps1`
 
