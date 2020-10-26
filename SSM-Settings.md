@@ -4,4 +4,4 @@
 
  Others will have a note next to them, of what it can be changed to. Like the console text color. 
 
-> core_settings.ps1 will now be copied to Steam-Server-Manager\custom_settings.ps1 on first run. Local settings can be changed here and will not be overwritten during updates. 
+> core_settings.ps1 will now be copied to Steam-Server-Manager\config-local\local_settings.ps1 on first run. Local settings can be changed here and will not be overwritten during updates. 
