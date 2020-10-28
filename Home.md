@@ -12,6 +12,8 @@
 
 :pushpin: [Command Basics](https://github.com/Robomikel/Steam-Server-Manager/wiki/Basic-Operations)  
 
+:pushpin: [stats command](https://github.com/Robomikel/Steam-Server-Manager/wiki/stats-command)
+
 :pushpin: [SSM Settings](https://github.com/Robomikel/Steam-Server-Manager/wiki/SSM-Settings) 
 
 :pushpin: [Monitor command](https://github.com/Robomikel/Steam-Server-Manager/wiki/Monitor-Command) 
