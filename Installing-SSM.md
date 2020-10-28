@@ -16,6 +16,6 @@ Set-Location Steam-Server-Manager
 
  OR
 
- 2. Download .zip file from the Home page [zip](https://github.com/Robomikel/Steam-Server-Manager/archive/master.zip) extract files in the directory you wish to install servers. Then you are ready to start SSM commands once you are in "Steam-Server-Manager" folder. 
+ 2. Download [zip](https://github.com/Robomikel/Steam-Server-Manager/archive/master.zip) file from the Home page and extract files in the directory you wish to install servers. Then you are ready to start SSM commands once you are in "Steam-Server-Manager" folder. 
  All Games, Backups, and Files will be installed in this folder. 
  >You may need to right-click .zip and check the box for an "un-block" file before extracting on some version of Windows 10 or  ```gci -r | Unblock-File``` command in the root of SSM
