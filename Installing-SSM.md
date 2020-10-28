@@ -1,10 +1,8 @@
-How to Install SSM: 
+How to Install SSM: Download/Extract or Paste Commands in Windows. 
 
- 1. Open Powershell, which is built into Windows. Version 5 with Windows 10. You can also download PowerShell 7 from github.com/PowerShell/PowerShell and install it as a side by side installer.  
->Windows 10 may require to unblock  and extract. "Ready to start" ./ssm commands. 
+ Minimum Requirement Version 5. You can also download PowerShell 7 from github.com/PowerShell/PowerShell and install it as a side by side installer.  
 
-
-2. Copy and Paste below commands into PowerShell console. Make sure you are in the directory you wish to install SSM and Game Servers. `cd G:\server\`  
+1. Copy and Paste the below commands into PowerShell console. Make sure you are in the directory you wish to install SSM and Game Servers. `cd G:\server\`  
 PS Commands: 
  
   ```
@@ -18,8 +16,6 @@ Set-Location Steam-Server-Manager
 
  OR
 
- Download .zip file from Home page [zip](https://github.com/Robomikel/Steam-Server-Manager/archive/master.zip) 
- You may need to right-click .zip and check the box for an "un-block" file before extracting on some version of Windows 10. Downloaded files and in the Directoy Use ```gci -r | Unblock-File``` command
- open PowerShell and change directory to were you would like SSM and servers to be installed ```cd G:\Some\Path``` 
- Then you are ready to start SSM commands once you are in "Steam-Server-Manager" folder. 
+ 2. Download .zip file from the Home page [zip](https://github.com/Robomikel/Steam-Server-Manager/archive/master.zip) extract files in the directory you wish to install servers. Then you are ready to start SSM commands once you are in "Steam-Server-Manager" folder. 
  All Games, Backups, and Files will be installed in this folder. 
+ >You may need to right-click .zip and check the box for an "un-block" file before extracting on some version of Windows 10 or  ```gci -r | Unblock-File``` command in the root of SSM
