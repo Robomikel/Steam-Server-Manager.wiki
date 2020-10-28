@@ -23,4 +23,4 @@ Set-Location Steam-Server-Manager
 
 **UPGRADING**   
 If you are having issues updating use these steps to resolve. 
-If you do not need all of the Default-configs you can move the folder out of the root. Change directory to the directory next to Steam-Server-Manager. so you are not directly in the folder. You can use the PS commands from this directory and it will overwrite Steam-Server-Manger .ps1's. if you downloaded the zip. paste the contents into your SSM folders and overwrite. You may have to unblock the files with the command ```gci -r | Unblock-File``` in the root of SSM
+If you do not need all of the Default-configs you can move the folder out of the root or keep the folder and the  Default-configs you want. Change directory to the directory next to Steam-Server-Manager. so you are not directly in the folder. You can use the PS commands from this directory and it will overwrite Steam-Server-Manger .ps1's. if you downloaded the zip. paste the contents into your SSM folders and overwrite. You may have to unblock the files with the command ```gci -r | Unblock-File``` in the root of SSM
