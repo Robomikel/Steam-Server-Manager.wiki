@@ -16,3 +16,6 @@ Example:
 **After**  
 `#                            Server Launch Params `  
 `$global:launchParams        = @("${executable} ${defaultmap}?Scenario=${scenario}?MaxPlayers=${maxplayers}?Lighting=${lighting} -Port=${port} -QueryPort=${queryport} -log -Mods ModDownloadTravelTo=TORO?Scenario=Scenario_TORO_Checkpoint_Security?Lighting=Night")`
+
+
+> changing hostname from variables-*.ps1 will automatically change the server config during startup
