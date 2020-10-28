@@ -1,0 +1,1 @@
+`./ssm stats` will launch and fetch a live CPU graph and start collecting stats. after the 1 minute will show Memory and CPU history. I like to run this command after the start command. Gives you good information on the loaded resources used. 
