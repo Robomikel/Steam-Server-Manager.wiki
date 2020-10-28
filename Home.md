@@ -1,6 +1,6 @@
 ## Welcome to the Steam-Server-Manger wiki! :boom:
 
-:pushpin: [Installing SSM](https://github.com/Robomikel/Steam-Server-Manager/wiki/Installing-SSM)  
+:pushpin: [Installing/Upgrading SSM](https://github.com/Robomikel/Steam-Server-Manager/wiki/Installing-SSM)  
 
 :pushpin: [Configure Default Variables before Game Server install](https://github.com/Robomikel/Steam-Server-Manager/wiki/Configure-Default-Variables-before-Game-Server-install)  
 
