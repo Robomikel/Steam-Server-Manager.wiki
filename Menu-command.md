@@ -1,0 +1,1 @@
+using `./ssm menu` will launch SSM in menu mode. showing a list of all the commands. use arrow keys `j` or `k` will cycle though the options. `Enter` to select. 
