@@ -8,7 +8,7 @@
 
 :pushpin: [Install your first Dedicated Server with SSM](https://github.com/Robomikel/Steam-Server-Manager/wiki/Install-your-first-Dedicated-Server-with-SSM)  
 
-:pushpin: [Changing Per instance variables](https://github.com/Robomikel/Steam-Server-Manager/wiki/Changing-Per-instance-variables)
+:pushpin: [Changing Per instance variables - Launch Params](https://github.com/Robomikel/Steam-Server-Manager/wiki/Changing-Per-instance-variables)
 
 :pushpin: [Command Basics](https://github.com/Robomikel/Steam-Server-Manager/wiki/Basic-Operations)  
 
