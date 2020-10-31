@@ -32,4 +32,6 @@
 
 :pushpin: [MCRcon command](https://github.com/Robomikel/Steam-Server-Manager/wiki/MCRcon-Command) 
 
-:pushpin: [AutoRestart command](https://github.com/Robomikel/Steam-Server-Manager/wiki/AutoRestart-command) 
+:pushpin: [install-restart command](https://github.com/Robomikel/Steam-Server-Manager/wiki/AutoRestart-command) 
+
+:pushpin: [install-mod command](https://github.com/Robomikel/Steam-Server-Manager/wiki/AutoRestart-command) 
