@@ -5,3 +5,5 @@
 
 > If you receive a connection error, try setting the above variable to "on"  
 > Running this command will download and install MCRcon from GitHub the first time or if it cannot locate the mcrcon.exe 
+
+Depends on Variables: $extip, $ip, $port, $queryport, $rconpassword
