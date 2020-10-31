@@ -1,0 +1,4 @@
+`./ssm install-mod <ServerFolder>` will install Available mod support application/add-on like Oxide, Forge, SourceMod, and MetaMod. Allowing you to load plugins or mods. Uses the directory variable $systemdir to know the location to install the mod (ie. sm, mm). This should be set on some popular games other games may need you to add the directory you want SourceMod or Oxide to be installed.  Command_modinstall.ps1 contains the function to correlate AppID to Mod app. 
+
+ Dependent on     #                       System Directory
+                  $global:systemdir       = "$serverdir"
