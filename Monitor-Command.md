@@ -4,6 +4,6 @@
 
  > Selecting the Default N. Will run task in the foreground. This means you will see a PowerShell window pop open every 5 minutes and will not run if you log out or not logged in.
 
- > Selecting Y. Will prompt for a Username and Password for the user that is currently logged in. It will run the task in the background and you will not see the window pop open. It will also run the server in the background as well. 
+ > Selecting Y. Will prompt for a Username and Password for the user that is currently logged in. It will run the task in the background and you will not see the window pop open. It will also run the server in the background as well. Recommend creating a normal user account to run SSM 
 
 > user accounts will need to be in "logon as batch" job group
