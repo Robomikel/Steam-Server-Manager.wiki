@@ -6,5 +6,6 @@ Now Server files can be restored from backups in SSM. use ```./ssm restore <serv
 
 > Depends on Variables-*.ps1 and serverFolder. Users PS to UnZip. 
 
+> Backups located in `Steam-Server-Manager\Backups`
 
 ![Restore Command](https://github.com/Robomikel/Steam-Server-Manager/blob/master/RestoreMenu.jpg)
