@@ -34,4 +34,4 @@
 
 :pushpin: [install-restart command](https://github.com/Robomikel/Steam-Server-Manager/wiki/AutoRestart-command) 
 
-:pushpin: [install-mod command](https://github.com/Robomikel/Steam-Server-Manager/wiki/AutoRestart-command) 
+:pushpin: [install-mod command](https://github.com/Robomikel/Steam-Server-Manager/wiki/Install-mod-Command) 
