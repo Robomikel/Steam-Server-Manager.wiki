@@ -1,6 +1,6 @@
 ## Welcome to the Steam-Server-Manger wiki! :boom:
 
-:pushpin: [Dependencies](https://github.com/Robomikel/Steam-Server-Manager/wiki/Menu-command)
+:pushpin: [Dependencies](https://github.com/Robomikel/Steam-Server-Manager/wiki/Dependencies)
 
 :pushpin: [Menu Command](https://github.com/Robomikel/Steam-Server-Manager/wiki/Menu-command)
 
