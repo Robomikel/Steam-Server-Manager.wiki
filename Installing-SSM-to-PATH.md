@@ -1,0 +1,21 @@
+> change "C:\Users\ssm\Steam-Server-Manager" to current Exracted SSM location   
+
+
+EDIT:  ssm.ps1
+         Line 20  to 
+```$currentdir = "C:\Users\ssm\Steam-Server-Manager"```
+
+Create PS Profile
+```New-Item -path $profile -type file –force```
+
+> Default profile path location is in C:\Users\<User>\Documents\WindowsPowerShell
+
+Edit Profile 
+ADD: 
+```
+$env:Path += ";C:\Users\ssm\Steam-Server-Manager"
+$env:Path += ";C:\Users\ssm\Steam-Server-Manager\functions"
+$env:Path += ";C:\Users\ssm\Steam-Server-Manager\data"
+```
+
+> change "C:\Users\ssm\Steam-Server-Manager" to current Exracted SSM location
