@@ -8,7 +8,9 @@ EDIT:  ssm.ps1
 Create PS Profile
 ```New-Item -path $profile -type file –force```
 
-> Default profile path location is in C:\Users\<User>\Documents\WindowsPowerShell
+> Default profile path location is in C:\Users\\<User>\Documents\WindowsPowerShell for PS5
+
+> Default profile path location is in C:\Users\\<User>\Documents\PowerShell for PS7
 
 Edit Profile 
 ADD: 
