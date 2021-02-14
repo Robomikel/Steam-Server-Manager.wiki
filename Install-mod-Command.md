@@ -3,4 +3,14 @@
  Dependent on     #                       System Directory
                   $global:systemdir       = "$serverdir"
 
+* SourceMod
+* MetaMod
+* Oxide
+* CSGO Get5
+* CSGO Pug
+* Steam Works
+* 7D2D Undead Legacy
+* Minecraft Forge
+
+> See update-mod for Rust Plugins updates. 
 
