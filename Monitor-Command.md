@@ -9,5 +9,5 @@
 > user accounts will need to be in "logon as batch" job group
 
 
-**Pre-release**
+**Pre-release**   
 Will now install Gamedig(NodeJS) to Query server after process check. Will restart and send an alert if it cannot query the server. 
