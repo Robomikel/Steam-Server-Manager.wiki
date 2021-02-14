@@ -7,3 +7,7 @@
  > Selecting Y. Will prompt for a Username and Password for the user that is currently logged in. It will run the task in the background and you will not see the window pop open. It will also run the server in the background as well. Recommend creating a normal user account to run SSM 
 
 > user accounts will need to be in "logon as batch" job group
+
+
+**Pre-release**
+Will now install Gamedig(NodeJS) to Query server after process check. Will restart and send an alert if it cannot query the server. 
