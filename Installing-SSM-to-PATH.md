@@ -21,5 +21,3 @@ $env:Path += ";C:\Users\ssm\Steam-Server-Manager\data"
 ```
 
 > change "C:\Users\ssm\Steam-Server-Manager" to current Exracted SSM location
-
-You can now use ```ssm.ps1``` in any location. Server files will install in this location the command is ran
