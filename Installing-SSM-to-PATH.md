@@ -2,7 +2,7 @@
 
 
 EDIT:  ssm.ps1
-         Line 20  to 
+         Line 23  to 
 ```$currentdir = "C:\Users\ssm\Steam-Server-Manager"```
 
 Create PS Profile
