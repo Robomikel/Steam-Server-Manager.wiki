@@ -1,9 +1,10 @@
-> change "C:\Users\ssm\Steam-Server-Manager" to current Exracted SSM location   
+( ssm-path branch Testing)
 
+> change "C:\Users\ssm\Steam-Server-Manager" to current Exracted SSM location   
 
 EDIT:  ssm.ps1
          Line 23  to 
-```$currentdir = "C:\Users\ssm\Steam-Server-Manager"```
+```$ssmwd= "C:\Users\ssm\Steam-Server-Manager"```
 
 Create PS Profile
 ```New-Item -path $profile -type file –force```
