@@ -2,9 +2,11 @@
 
 > change "C:\Users\ssm\Steam-Server-Manager" to current Exracted SSM location   
 
-EDIT:  ssm.ps1
-         Line 23  to 
-```$ssmwd= "C:\Users\ssm\Steam-Server-Manager"```
+EDIT:  ssm.ps1 Lines 24 and 25  
+   `# backup Directory   `    
+   `$bwd = C:\Users\ssm\Pictures   `   
+  ` # Serverfiles Directory   `   
+   `$sfwd = C:\Users\Public\Documents`   
 
 Create PS Profile
 ```New-Item -path $profile -type file –force```
