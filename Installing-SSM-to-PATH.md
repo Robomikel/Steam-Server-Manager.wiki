@@ -1,6 +1,6 @@
 ( ssm-path branch Testing)
 
-> change "C:\Users\ssm\Steam-Server-Manager" to current Exracted SSM location   
+> change Backup Dir and ServerFiles Dir   
 
 EDIT:  ssm.ps1 Lines 24 and 25  
    `# backup Directory   `    
@@ -16,6 +16,7 @@ Create PS Profile
 > Default profile path location is in C:\Users\User\Documents\PowerShell for PS7
 
 Edit Profile 
+> change "C:\Users\ssm\Steam-Server-Manager" to current Exracted SSM location   
 ADD: 
 ```
 $env:Path += ";C:\Users\ssm\Steam-Server-Manager"
