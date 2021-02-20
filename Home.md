@@ -1,16 +1,16 @@
 ## Welcome to the Steam-Server-Manger wiki! :boom:
 
-:pushpin: [Dependencies](https://github.com/Robomikel/Steam-Server-Manager/wiki/Dependencies)
+:pushpin: [Dependencies [optional] ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Dependencies)
 
-:pushpin: [Verbose](https://github.com/Robomikel/Steam-Server-Manager/wiki/Verbose)
+:pushpin: [Verbose [optional] ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Verbose)
 
-:pushpin: [Menu Command](https://github.com/Robomikel/Steam-Server-Manager/wiki/Menu-command)
+:pushpin: [Menu Command [optional] ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Menu-command)
 
 :pushpin: [Installing/Upgrading SSM](https://github.com/Robomikel/Steam-Server-Manager/wiki/Installing-SSM)  
 
-:pushpin: [Installing SSM to PATH](https://github.com/Robomikel/Steam-Server-Manager/wiki/Installing-SSM-to-PATH)  
+:pushpin: [Installing SSM to PATH [optional] ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Installing-SSM-to-PATH)  
 
-:pushpin: [Custom Backup and Serverfiles Directories](https://github.com/Robomikel/Steam-Server-Manager/wiki/Custom-Backup-and-ServerFiles-Directories)  
+:pushpin: [Custom Backup and Serverfiles Directories [optional] ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Custom-Backup-and-ServerFiles-Directories)  
 
 :pushpin: [Configure Default Variables during Game Server install](https://github.com/Robomikel/Steam-Server-Manager/wiki/Configure-Default-Variables-during-Game-Server-install)  
 
