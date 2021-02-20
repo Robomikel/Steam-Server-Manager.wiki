@@ -10,6 +10,8 @@
 
 :pushpin: [Installing SSM to PATH](https://github.com/Robomikel/Steam-Server-Manager/wiki/Installing-SSM-to-PATH)  
 
+:pushpin: [Custom Backup and Serverfiles Directories](https://github.com/Robomikel/Steam-Server-Manager/wiki/Custom-Backup-and-ServerFiles-Directories)  
+
 :pushpin: [Configure Default Variables during Game Server install](https://github.com/Robomikel/Steam-Server-Manager/wiki/Configure-Default-Variables-during-Game-Server-install)  
 
 :pushpin: [Install your first Dedicated Server with SSM](https://github.com/Robomikel/Steam-Server-Manager/wiki/Install-your-first-Dedicated-Server-with-SSM)  
