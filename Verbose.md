@@ -4,3 +4,5 @@
 > disabled logo but still shows function call for logo
 
 > Use `ssm -?` to view format
+
+> not recommended with `ssm menu` command
