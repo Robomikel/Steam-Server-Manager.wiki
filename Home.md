@@ -48,4 +48,4 @@
 
 :pushpin: [install-ws command](https://github.com/Robomikel/Steam-Server-Manager/wiki/Install-Steam-Workshop-with-SSM) 
 
-:pushpin: [Moving Server Folder](https://github.com/Robomikel/Steam-Server-Manager/wiki/Note:-Moving-Server-Folder) 
+:pushpin: [Notes](https://github.com/Robomikel/Steam-Server-Manager/wiki/Note:-Moving-Server-Folder) 
