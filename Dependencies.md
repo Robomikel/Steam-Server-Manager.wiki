@@ -2,6 +2,8 @@ Technically SSM will install everything it needs. Although, if you would like to
  You can install these programs to avoid downloading portable version.  
   - 7zip x64 ( https://www.7-zip.org/download.html )  ( https://www.7-zip.org/a/7z1900-x64.exe )
      * SSM will look in Program Files to verify install
+
+> ! If using PowerShell 7 Recommend NodeJS 12 LTS program install and not using portable
   - NodeJS 12 LTS ( https://nodejs.org/en/blog/release/v12.13.0/ ) ( https://nodejs.org/dist/v12.13.0/win-x64/node.exe )
      * SSM will look in Program Files to verify install
      * SSM will install gamedig if not installed
