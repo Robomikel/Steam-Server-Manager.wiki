@@ -1,4 +1,4 @@
-   The AutoRestart command `./ssm autorestart <ServerFolder>` will create a scheduled task that will restart the server at a specific time. You will have the option to run in foreground and in the background, similar to the [monitor command](https://github.com/Robomikel/Steam-Server-Manager/wiki/Monitor-Command). 
+   The install-restart command `./ssm install-restart <ServerFolder>` will create a scheduled task that will restart the server at a specific time. You will have the option to run in foreground and in the background, similar to the [monitor command](https://github.com/Robomikel/Steam-Server-Manager/wiki/Monitor-Command). 
 
   **Run Task Whether the user is logged on or not?**  
  Default is N for foreground
