@@ -2,6 +2,8 @@
 
 :pushpin: [Dependencies](https://github.com/Robomikel/Steam-Server-Manager/wiki/Dependencies)
 
+:pushpin: [Dependencies](https://github.com/Robomikel/Steam-Server-Manager/wiki/Verbose)
+
 :pushpin: [Menu Command](https://github.com/Robomikel/Steam-Server-Manager/wiki/Menu-command)
 
 :pushpin: [Installing/Upgrading SSM](https://github.com/Robomikel/Steam-Server-Manager/wiki/Installing-SSM)  
