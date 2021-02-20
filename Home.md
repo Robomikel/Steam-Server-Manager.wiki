@@ -1,6 +1,6 @@
 ## Welcome to the Steam-Server-Manger wiki! :boom:
 
-:heavy_check_mark: [Dependencies [optional] ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Dependencies)
+:pushpin: [Dependencies ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Dependencies)
 
 :heavy_check_mark: [Verbose [optional] ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Verbose)
 
