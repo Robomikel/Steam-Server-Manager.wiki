@@ -2,7 +2,7 @@
 
 >  ❗ PS 7 Recommend using NodeJS 12 LTS Program installer and not portable
 
- The Monitor-job command will actually install a scheduled task that uses the monitor command. `./ssm monitor <ServerFolder>` or `./ssm monitor-job sdtdserver`. You will have the option to run a task when the user is logged in or not. The task is set to run every 5 minutes.
+ The `install-monitor` command will actually install a scheduled task that uses the monitor command. `./ssm monitor <ServerFolder>` or `./ssm install-monitor sdtdserver`. You will have the option to run a task when the user is logged in or not. The task is set to run every 5 minutes.
 
  > Selecting the Default N. Will run task in the foreground. This means you will see a PowerShell window pop open every 5 minutes and will not run if you log out or not logged in.
 
