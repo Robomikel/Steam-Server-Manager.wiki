@@ -1,16 +1,16 @@
 ## Welcome to the Steam-Server-Manger wiki! :boom:
 
-:pushpin: [Dependencies [optional] ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Dependencies)
+:heavy_check_mark: [Dependencies [optional] ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Dependencies)
 
-:pushpin: [Verbose [optional] ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Verbose)
+:heavy_check_mark: [Verbose [optional] ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Verbose)
 
-:pushpin: [Menu Command [optional] ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Menu-command)
+:heavy_check_mark: [Menu Command [optional] ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Menu-command)
 
 :pushpin: [Installing/Upgrading SSM](https://github.com/Robomikel/Steam-Server-Manager/wiki/Installing-SSM)  
 
-:pushpin: [Installing SSM to PATH [optional] ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Installing-SSM-to-PATH)  
+:heavy_check_mark: [Installing SSM to PATH [optional] ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Installing-SSM-to-PATH)  
 
-:pushpin: [Custom Backup and Serverfiles Directories [optional] ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Custom-Backup-and-ServerFiles-Directories)  
+:heavy_check_mark: [Custom Backup and Serverfiles Directories [optional] ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Custom-Backup-and-ServerFiles-Directories)  
 
 :pushpin: [Configure Default Variables during Game Server install](https://github.com/Robomikel/Steam-Server-Manager/wiki/Configure-Default-Variables-during-Game-Server-install)  
 
@@ -48,4 +48,4 @@
 
 :pushpin: [install-ws command](https://github.com/Robomikel/Steam-Server-Manager/wiki/Install-Steam-Workshop-with-SSM) 
 
-:pushpin: [Notes](https://github.com/Robomikel/Steam-Server-Manager/wiki/Notes) 
+:book: [Notes](https://github.com/Robomikel/Steam-Server-Manager/wiki/Notes) 
