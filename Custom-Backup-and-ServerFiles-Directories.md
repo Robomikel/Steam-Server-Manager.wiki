@@ -14,7 +14,7 @@ EDIT:  config-local\local_settings.ps1
 
 > run `ssm` command at least once to populate local_settings.ps1
 
-> Previous installs may need to rename local_settings.ps1 to download current config
+> If you don't see these options, Previous installs may need to rename local_settings.ps1 to download current config
 
  
 `#############   Custom Directories        ###############`   
