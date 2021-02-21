@@ -12,7 +12,7 @@ Edit Profile
 > change "C:\Users\ssm\Steam-Server-Manager" to current Exracted SSM location   
 ADD: 
 ```
-$env:Path += ";C:\Users\ssm\Steam-Server-Manager"
+$env:Path += ";C:\Path\To\Steam-Server-Manager"
 
 ```
 
