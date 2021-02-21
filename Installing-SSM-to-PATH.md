@@ -1,4 +1,4 @@
-( Pre-Release branch Testing)
+( Pre-Release branch )
 ### SSM To Path
 
 Create PS Profile
