@@ -10,22 +10,22 @@ By Default the Backup and Serverfiles will install in SSM root. ssm-path branch 
 
 Change $PSScriptRoot to Custom Path wrap in quotes   
 
-EDIT:  ssm.ps1 Lines 25 and 27   
+EDIT:  config-local\local_settings.ps1
+
+> run `ssm` command at least once to populate local_settings.ps1
+ 
 `#############   Custom Directories        ###############`   
-`#       Backup Directory`   
-`$bwd = $PSScriptRoot`   
-`#       Serverfiles Directory`   
-`$sfwd = $PSScriptRoot`   
+`#                                       Backup Directory`   
+`$global:bwd                              = $PSScriptRoot`   
+`#                                  Serverfiles Directory`   
+`$global:sfwd                             = $PSScriptRoot`   
 `######################################################### `   
 
 To:    
 `#############   Custom Directories        ###############`   
-`#       Backup Directory`   
-`$bwd = "C:\Path\To\Backups"`   
-`#       Serverfiles Directory`   
-`$sfwd = "C:\Path\To\Serverfiles"`   
+`#                                       Backup Directory`   
+`$global:bwd                         = "C:\Path\To\Backups"`   
+`#                                   Serverfiles Directory`   
+`$global:sfwd                   = "C:\Path\To\servers"`   
 `######################################################### ` 
 
-> Edit ssm.ps1   
-> $bwd = "C:\Users\ssm\Pictures"   
-> $sfwd = "C:\Users\Public\Documents"   
