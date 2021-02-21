@@ -16,9 +16,9 @@ EDIT:  config-local\local_settings.ps1
  
 `#############   Custom Directories        ###############`   
 `#                                       Backup Directory`   
-`$global:bwd                              = $PSScriptRoot`   
+`$global:bwd                              = "ssm\current\path"`   
 `#                                  Serverfiles Directory`   
-`$global:sfwd                             = $PSScriptRoot`   
+`$global:sfwd                             = "ssm\current\path"`   
 `######################################################### `   
 
 To:    
