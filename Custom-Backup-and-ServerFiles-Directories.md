@@ -6,7 +6,7 @@
   > having seperate serverfiles folder will increase menu command functionality   
 
 
-By Default the Backup and Serverfiles will install in SSM root. ssm-path branch is currently testing the option to have SSM in PATH See [Wiki](https://github.com/Robomikel/Steam-Server-Manager/wiki/Installing-SSM-to-PATH). Also, have Backup and serverfiles in separate directories/locations  
+By Default the Backup and Serverfiles will install in SSM root. Pre-release branch is currently testing the option to have SSM in PATH See [Wiki](https://github.com/Robomikel/Steam-Server-Manager/wiki/Installing-SSM-to-PATH). Also, have Backup and serverfiles in separate directories/locations  
 
 Change $PSScriptRoot to Custom Path wrap in quotes   
 
