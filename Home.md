@@ -2,15 +2,15 @@
 
 :pushpin: [Dependencies ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Dependencies)
 
-:heavy_check_mark: [Verbose [optional] ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Verbose)
+:bulb: [Verbose [optional] ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Verbose)
 
-:heavy_check_mark: [Menu Command [optional] ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Menu-command)
+:bulb: [Menu Command [optional] ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Menu-command)
 
 :pushpin: [Installing/Upgrading SSM](https://github.com/Robomikel/Steam-Server-Manager/wiki/Installing-SSM)  
 
-:heavy_check_mark: [Installing SSM to PATH [optional] ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Installing-SSM-to-PATH)  
+:bulb: [Installing SSM to PATH [optional] ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Installing-SSM-to-PATH)  
 
-:heavy_check_mark: [Custom Backup and Serverfiles Directories [optional] ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Custom-Backup-and-ServerFiles-Directories)  
+:bulb: [Custom Backup and Serverfiles Directories [optional] ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Custom-Backup-and-ServerFiles-Directories)  
 
 :pushpin: [Configure Default Variables during Game Server install](https://github.com/Robomikel/Steam-Server-Manager/wiki/Configure-Default-Variables-during-Game-Server-install)  
 
