@@ -18,4 +18,4 @@ $env:Path += ";C:\Path\To\Steam-Server-Manager"
 
 > change "C:\Users\ssm\Steam-Server-Manager" to current Exracted SSM location
 
-> adding to Path will allow to use command in any directly in the terminal. Also removes the need to pre-pend with `.\ssm` Use `ssm` In terminal 
+> adding to Path will allow to use command in any directory in the terminal. Also removes the need to pre-pend with `.\ssm` Use `ssm` In terminal 
