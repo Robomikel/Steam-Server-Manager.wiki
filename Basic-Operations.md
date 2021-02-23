@@ -11,4 +11,4 @@ Example:
 `./ssm stop sdtdserver`  
 `./ssm restart insserver`  
 
->  Stopping the server will disable the monitor job and starting will re-enable it.
+>  Stopping the server will disable the monitor and daily restart job and starting will re-enable them.
