@@ -9,13 +9,12 @@ Create PS Profile
 > Default profile path location is in C:\Users\User\Documents\PowerShell for PS7
 
 Edit Profile 
-> change "C:\Users\ssm\Steam-Server-Manager" to current Exracted SSM location   
 ADD: 
 ```
 $env:Path += ";C:\Path\To\Steam-Server-Manager"
 
 ```
 
-> change "C:\Users\ssm\Steam-Server-Manager" to current Exracted SSM location
+> adding to Path will allow using the command in any directory in the terminal. Also removes the need to pre-pend with `.\ssm` Use `ssm` In the terminal 
 
-> adding to Path will allow to use command in any directory in the terminal. Also removes the need to pre-pend with `.\ssm` Use `ssm` In terminal 
+> See Custom Backup and Server Files Directories [WiKi](https://github.com/Robomikel/Steam-Server-Manager/wiki/Custom-Backup-and-ServerFiles-Directories)
