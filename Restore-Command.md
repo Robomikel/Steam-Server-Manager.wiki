@@ -8,4 +8,6 @@ Now Server files can be restored from backups in SSM. use ```./ssm restore <serv
 
 > Backups located in `Steam-Server-Manager\Backups`
 
+> See Custom Backup and Server files Directories in Wiki
+
 ![Restore Command](https://github.com/Robomikel/Steam-Server-Manager/blob/master/RestoreMenu.jpg)
