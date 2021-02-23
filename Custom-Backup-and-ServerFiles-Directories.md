@@ -1,4 +1,4 @@
-(pre-release branch )
+
 
 ### Custom Backup Directories and Serverfiles Directory
   > If you host several servers. May be a good idea to have backups on seperate Drive from serverfiles   
