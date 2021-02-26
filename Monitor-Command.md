@@ -4,7 +4,7 @@
 Query server after process check   
  - Will restart and send an alert if it cannot query the server. Will install Gamedig(NodeJS) portable if not installed on the machine. Enable `$monquery = 'on'` in local_settings.ps1   
 
-
+> Test Monitor Query with ./ssm query <serverfolder>. [Wiki](https://github.com/Robomikel/Steam-Server-Manager/wiki/Query-Command---(Gamedig))
 
 >  ❗ Query server: PS 7 Recommend using NodeJS 12 LTS Program installer and not portable
 
