@@ -20,9 +20,9 @@ Now that you have SSM files downloaded, Extracted, and in PowerShell at the dire
      - it will ask if the login was successful. check last lines of output and verified "logged in OK" is present. Then press Y. Else retry.
      - SSM will notify if password is incorrect. read the output in the console. 
 
-3. **Add Argument?, -beta... or leave Blank for none:** `-beta Experimental` 
+3. **Add Argument?, -beta... or leave Blank for none:**   
    - There will be an opportunity to add an argument for beta branches during the install. Enter in the entire argument.  
-Example.
+Example `-beta Experimental`    
 
 4. The install will start to download from steam using steamcmd and you will see a message to **Please Wait for output into console**. This is because steamCMD output is being analyzed for Keywords like Success or Failed. After some time, you will see progress. 
    > if you clicked out of the console window during install. You may need to press `Enter` in the console window to refresh the console. 
