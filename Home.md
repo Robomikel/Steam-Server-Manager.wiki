@@ -48,6 +48,6 @@
 
 :pushpin: [install-ws command](https://github.com/Robomikel/Steam-Server-Manager/wiki/Install-Steam-Workshop-with-SSM) 
 
-:pushpin: [Discord Bot (experimental) ](https://github.com/Robomikel/Steam-Server-Manager/wiki/DiscordJS-Bot-and-Pode-API-for-SSM) 
+:pushpin: [Discord command Bot (experimental) ](https://github.com/Robomikel/Steam-Server-Manager/wiki/DiscordJS-Bot-and-Pode-API-for-SSM) 
 
 :book: [Notes](https://github.com/Robomikel/Steam-Server-Manager/wiki/Notes) 
