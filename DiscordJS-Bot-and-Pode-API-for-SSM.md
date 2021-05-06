@@ -26,4 +26,8 @@ Starting:
    - start second session of PowerShell. Start Discord bot in Powershell
      > node `index.js`   
   
-       
+Discord Bot Commands:
+   - `!ssm start csgoserver`    
+   - `!ssm stop csgoserver`   
+   - `!ssm query csgoserver`  
+   - `!ssm details csgoserver`     
