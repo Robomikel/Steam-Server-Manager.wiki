@@ -1,0 +1,29 @@
+
+You can use discord to start, stop, and get details for a server with SSM. 
+   > this is not totally finished. very experimental at this point   
+ Install:   
+   - Install the system-wide installer for [NodeJS](https://github.com/Robomikel/Steam-Server-Manager/wiki/Dependencies)   
+   - Install DiscordJS    
+       > in Powershell `npm install discord.js`   
+    - Install Pode   
+       > in Powershell `Install-Module Pode -Scope CurrentUser`   
+   - Use SSM Branch [Discord-Bot-API](https://github.com/Robomikel/Steam-Server-Manager/tree/Discord-Bot-API)   
+       > simply just adds a "disable clear vars" switch. Due to SSM breaks in Pode when clearing vars.   
+   - Create a Discord Bot   
+       1. https://discord.com/developers/applications   
+       2. Create Application   
+       3. GoTo Bot section and create bot. Make note of Bot Token   
+       4. GoTo OAuth2 and make note of Client ID   
+   - Add Bot Token to config.json in root of SSM branch   
+   - in config.json change serverfolder name to the server folder you want to use with bot. ie. "csgoserver"   
+     > port is used for the API, not the steam ports. no change needed.   
+   - Invite Bot to discord server using `https://discordapp.com/oauth2/authorize?client_id=<bot client id here>&scope=bot`   
+
+Starting:
+    >  install root of SSM.
+   - Start Pode in Powershell
+     >  `./server.ps1`
+   - Start Discord bot
+     > node index.js
+  
+       
