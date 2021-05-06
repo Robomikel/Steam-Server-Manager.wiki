@@ -1,6 +1,8 @@
 
 You can use discord to start, stop, and get details for a server with SSM. 
-   > this is not totally finished. very experimental at this point   
+   > this is not totally finished. very experimental at this point    
+
+
  Install:   
    - Install the system-wide installer for [NodeJS](https://github.com/Robomikel/Steam-Server-Manager/wiki/Dependencies)   
    - Install DiscordJS    
@@ -31,3 +33,6 @@ Discord Bot Commands:
    - `!ssm stop csgoserver`   
    - `!ssm query csgoserver`  
    - `!ssm details csgoserver`     
+
+
+> Just as a note. You need a server installed and running already. Use local_settings.ps1 to point to were ServerFiles is located. Test without bot to make sure ssm commands work. Like start, stop, and query etc...
