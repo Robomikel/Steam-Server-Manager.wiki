@@ -10,7 +10,7 @@ You can use discord to start, stop, and get details for a server with SSM.
    - Install Pode   
        > in Powershell `Install-Module Pode -Scope CurrentUser`   
    - Use SSM Branch [Discord-Bot-API](https://github.com/Robomikel/Steam-Server-Manager/tree/Discord-Bot-API)   
-       > simply just adds a "disable clear vars" switch. Due to SSM breaks in Pode when clearing vars.   
+       > simply just adds a "disable clear vars" switch. Due to SSM breaks in Pode when clearing vars. as well as details and query vars to bot  
        * Add branch to [path](https://github.com/Robomikel/Steam-Server-Manager/wiki/Installing-SSM-to-PATH)   
    - Create a Discord Bot   
        1. https://discord.com/developers/applications   
