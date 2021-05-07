@@ -5,10 +5,10 @@ You can use discord to start, stop, and get details for a server with SSM.
 
  Install:   
    - Install the system-wide installer for [NodeJS](https://github.com/Robomikel/Steam-Server-Manager/wiki/Dependencies)   
-   - Install DiscordJS    
-       > in Powershell `npm install discord.js`   
-   - Install Pode   
-       > in Powershell `Install-Module Pode -Scope CurrentUser`   
+   - ~~Install DiscordJS~~    
+       > ~~in Powershell `npm install discord.js`~~   
+   - ~~Install Pode~~      
+       > ~~in Powershell `Install-Module Pode -Scope CurrentUser`~~   
    - Use SSM Branch [Discord-Bot-API](https://github.com/Robomikel/Steam-Server-Manager/tree/Discord-Bot-API)   
        > simply just adds a "disable clear vars" switch. Due to SSM breaks in Pode when clearing vars. as well as details and query vars to bot  
        * Add branch to [path](https://github.com/Robomikel/Steam-Server-Manager/wiki/Installing-SSM-to-PATH)   
@@ -24,10 +24,12 @@ You can use discord to start, stop, and get details for a server with SSM.
 
 Starting:     
    - In root of SSM
-   - Open new session of PowerShell. Start Pode in Powershell   
-     >  `./server.ps1`   
-   - start second session of PowerShell. Start Discord bot in Powershell
-     > node `index.js`   
+   - ~~Open new session of PowerShell. Start Pode in Powershell~~   
+     >  ~~`./server.ps1`~~   
+   - ~~start second session of PowerShell. Start Discord bot in Powershell~~
+     > ~~node `index.js`~~   
+   - SSM command start-pode
+     `ssm start-pode` will download Pode. start pode and Discord bot. Use ctl-C to stop
   
 Discord Bot Commands:
    - `!ssm start csgoserver`    
