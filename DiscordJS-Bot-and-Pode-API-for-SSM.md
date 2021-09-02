@@ -6,7 +6,7 @@ You can use discord to start, stop, and get details for a server with SSM.
  Install:   
    - Install the system-wide installer for [NodeJS](https://github.com/Robomikel/Steam-Server-Manager/wiki/Dependencies)   
    - Use SSM Branch [Pre-release](https://github.com/Robomikel/Steam-Server-Manager/tree/pre-release/stabilizing)
-       > Moving to master branch soon
+       > Moving to master branch soon   
        > simply just adds a "disable clear vars" switch. Due to SSM breaks in Pode when clearing vars. as well as details and query vars to bot  
        * Add branch to [path](https://github.com/Robomikel/Steam-Server-Manager/wiki/Installing-SSM-to-PATH)   
    - Create a Discord Bot   
