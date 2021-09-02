@@ -2,6 +2,8 @@
 
 :pushpin: [Dependencies ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Dependencies)
 
+❗ [Discord command Bot (experimental, different from Discord Alerts) ](https://github.com/Robomikel/Steam-Server-Manager/wiki/DiscordJS-Bot-and-Pode-API-for-SSM) ❗
+
 :bulb: [Verbose [optional] ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Verbose)
 
 :bulb: [Menu Command [optional] ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Menu-command)
@@ -47,7 +49,5 @@
 :pushpin: [update-mod command](https://github.com/Robomikel/Steam-Server-Manager/wiki/Update-mod-command) 
 
 :pushpin: [install-ws command](https://github.com/Robomikel/Steam-Server-Manager/wiki/Install-Steam-Workshop-with-SSM) 
-
-:pushpin: [Discord command Bot (experimental) ](https://github.com/Robomikel/Steam-Server-Manager/wiki/DiscordJS-Bot-and-Pode-API-for-SSM) 
 
 :book: [Notes](https://github.com/Robomikel/Steam-Server-Manager/wiki/Notes) 
