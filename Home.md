@@ -16,7 +16,7 @@
 
 :pushpin: [Install your first Dedicated Server with SSM](https://github.com/Robomikel/Steam-Server-Manager/wiki/Install-your-first-Dedicated-Server-with-SSM)  
 
-❗ [The Game I want is not listed...](https://github.com/Robomikel/Steam-Server-Manager/wiki/Install-unsupported-server)  
+:exclamation: [The server I want is not listed...](https://github.com/Robomikel/Steam-Server-Manager/wiki/Install-unsupported-server)  
 
 :pushpin: [Changing Per instance variables - Launch Params](https://github.com/Robomikel/Steam-Server-Manager/wiki/Changing-Per-instance-variables)
 
