@@ -9,6 +9,6 @@ SSM will created a folder called `customserver`, It will prompt for APPID and pl
 SSM will not create a launch script with the above method. Find another game in the .csv that uses the same engine (ie Unreal Engine 4). Grab the [default-config](https://github.com/Robomikel/config-default) from the repo and use as template. Copy and save as new file name and Change the Function name as well. Then, edit it to fit your install. Add the filename and APPID to .csv and APPID to both functions in check_appid.ps1 as well. Make sure the file is in the default-config folder. Then, run the install again and it should build the launch script for you.   
 ###  OR   
 **CREATING CUSTOM launch script**   
-If you used the above step you should have a launch script. You could technically build a launch script from scratch. There are some variables that have to be in launch script to perform some functions. You have use an existing launch script as a template. Edit to match your folder paths and game config. 
+If you used the above step you should have a launch script. You could technically build a launch script from scratch. There are some variables that have to be in launch script to perform some functions. You can use an existing launch script as a template. Edit to match your folder paths and game config. 
 
 Finally, I have a [issue](https://github.com/Robomikel/Steam-Server-Manager/issues/25) open for these types of requests. Just let me know what game you would like to see.    
