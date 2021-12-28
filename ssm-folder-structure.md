@@ -1,8 +1,8 @@
 **SteamCMD**
-* `Path\To\Steam-Server-Manager\SteamCMD\*`   
+* `Path\To\Steam-Server-Manager\SteamCMD\*` - needs to be in this location
 
 **Server Files**   
-* `Path\To\Steam-Server-Manager\<serverfiles>\*`   
+* `Path\To\Steam-Server-Manager\<serverfiles>\*` - this can be customized  check wiki
 
 **Variables_*.ps1 for Launch Param Vars**   
 * `Path\To\Steam-Server-Manager\<serverfiles>\Variables-*.ps1` - Launch param and editable Vars unique to instance.
