@@ -23,7 +23,7 @@ This happens with the Portable Version NodeJS and PowerShell 7. Recommend NodeJS
 ----- 
 
 
-This server will operate in LAN mode only   
+**This server will operate in LAN mode only**   
 If the server displays this error in server console. 
 
 `Initializing Steam libraries for secure Internet server`   
