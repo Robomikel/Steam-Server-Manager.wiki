@@ -18,3 +18,31 @@ This happens with the Portable Version NodeJS and PowerShell 7. Recommend NodeJS
 **Note: Moving Server Folder**   
 
  If you need to move the server folder to another location. Check `Variables-*.ps1` in server folder. This will contain Vars for Executable location, Log location, and other Variables specifying serverfiles content. Update the Variables Paths with the new location. 
+
+
+----- 
+
+
+This server will operate in LAN mode only   
+If the server displays this error in server console. 
+
+`Initializing Steam libraries for secure Internet server`   
+`*********************************************************`  
+`*********************************************************`  
+`*       Unable to load Steam support library.*`  
+`*       Unable to load Steam support library.*`  
+`*       This server will operate in LAN mode only.*`  
+`*       This server will operate in LAN mode only.*`  
+`*********************************************************`  
+`*********************************************************`  
+
+check the root folder of the server and look for these files   
+
+ steamclient.dll   
+ steamclient64.dll  
+ tier0_s.dll   
+ tier0_s64.dll   
+ vstdlib_s.dll   
+ vstdlib_s64.dll   
+
+if you don't see these files, can try to copy them from another source or steam server.    
