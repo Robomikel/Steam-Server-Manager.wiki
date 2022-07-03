@@ -20,7 +20,7 @@ You can use discord to start, stop, and get details for a server with SSM.
    - Invite Bot to discord server using `https://discordapp.com/oauth2/authorize?client_id=<bot client id here>&scope=bot`   
 
 Starting:     
-   - In root folder of SSM 
+   - In root folder of SSM ❗
    - SSM command start-pode
      `ssm start-pode` will download Pode. start pode and Discord bot. Use ctl-C to stop
   
