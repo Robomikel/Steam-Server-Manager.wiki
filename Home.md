@@ -50,6 +50,8 @@
 
 :pushpin: [install-mod command](https://github.com/Robomikel/Steam-Server-Manager/wiki/Install-mod-Command) 
 
+:pushpin: [install-ws command](https://github.com/Robomikel/Steam-Server-Manager/wiki/Install-WS) 
+
 :pushpin: [update-mod command](https://github.com/Robomikel/Steam-Server-Manager/wiki/Update-mod-command) 
 
 :pushpin: [install-ws command](https://github.com/Robomikel/Steam-Server-Manager/wiki/Install-Steam-Workshop-with-SSM) 
