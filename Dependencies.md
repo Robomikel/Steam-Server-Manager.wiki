@@ -9,7 +9,7 @@ Technically SSM will install everything it needs. Although, if you would like to
      * SSM will look in Program Files to verify install
      * SSM will install gamedig if not installed
   - SteamCMD ( https://steamcdn-a.akamaihd.net/client/installer/steamcmd.zip )
-     *  steamcmd will have to unzipped and in a folder 'SteamCMD' in root of SSM
+     *  steamcmd will have to be unzipped and in a folder 'SteamCMD' in root of SSM
         ``` C:\path\to\Steam-Server-Manager\SteamCMD ```
         ``` C:\path\to\Steam-Server-Manager\SteamCMD\steamcmd.exe ```
 
