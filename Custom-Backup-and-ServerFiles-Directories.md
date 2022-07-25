@@ -8,7 +8,7 @@
 
 By Default the Backup and Serverfiles will install in SSM root. To have SSM in PATH See [Wiki](https://github.com/Robomikel/Steam-Server-Manager/wiki/Installing-SSM-to-PATH). Also, have Backup and serverfiles in separate directories/locations  
 
-Change $PSScriptRoot to Custom Path wrap in quotes   
+Change $global:sfwd or $global:bwd to Custom Path wrap in quotes   
 
 EDIT:  config-local\local_settings.ps1
 
