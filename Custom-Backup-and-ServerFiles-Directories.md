@@ -16,6 +16,7 @@ EDIT:  config-local\local_settings.ps1
 
 > If you don't see these options, Previous installs may need to rename local_settings.ps1 to download the current config
 
+> if you have an existing server folder. you want to create a folder like "servers" and put the existing server folder inside. Then change $sfwd to ```"G:\Servers\<my existing server folder>"```. If you install other servers they will fall in this "servers" folder   
  
 `#############   Custom Directories        ###############`   
 `#                                       Backup Directory`   
@@ -31,4 +32,5 @@ To:
 `#                                   Serverfiles Directory`   
 `$global:sfwd                   = "C:\Path\To\servers"`   
 `######################################################### ` 
+
 
