@@ -22,6 +22,7 @@ This happens with the Portable Version NodeJS and PowerShell 7. Recommend NodeJS
 
 ----- 
 
+**Server Query or steam Master not working**
 
 **This server will operate in LAN mode only**   
 If the server displays this error in server console. 
@@ -45,4 +46,4 @@ check the root folder of the server and look for these files
  vstdlib_s.dll   
  vstdlib_s64.dll   
 
-if you don't see these files, can try to copy them from another source or steam server.    
+if you don't see these files, can try to copy them from another steam server.
