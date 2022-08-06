@@ -56,4 +56,4 @@
 
 :pushpin: [install-ws command](https://github.com/Robomikel/Steam-Server-Manager/wiki/Install-Steam-Workshop-with-SSM) 
 
-:book: [Notes](https://github.com/Robomikel/Steam-Server-Manager/wiki/Notes) 
+:book: [Troubleshooting](https://github.com/Robomikel/Steam-Server-Manager/wiki/Troubleshooting) 
