@@ -47,3 +47,11 @@ check the root folder of the server and look for these files
  vstdlib_s64.dll   
 
 if you don't see these files, can try to copy them from another steam server.
+
+----
+
+**Finding used Ports on Process/Server**   
+
+I have a function in core_functions.ps1 name "Get-ProcPortBind". You can find the running process for your server with Get-Process, Find the Process for the server. Then, use Get-ProcProtBind $ProcessName to show Network Ports the process/server is using. It will help troubleshooting in find what ports need to Port Forwarded/Open. Keep in Mind some Traffic is outgoing only and may not need to be allowed incoming.    
+
+----
