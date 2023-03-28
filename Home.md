@@ -12,7 +12,7 @@
 
 :bulb: [Custom Backup and Serverfiles Directories [optional] ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Custom-Backup-and-ServerFiles-Directories)  
 
-💡 [Existing Server folder or Steamcmd folder](https://github.com/Robomikel/Steam-Server-Manager/wiki/Existing-Server-Files-and-Steamcmd-folder)
+💡 [Existing Server folder or Steamcmd folder](https://github.com/Robomikel/Steam-Server-Manager/wiki/Existing-Server-Files-and-Steamcmd-folder)   
 
 :pushpin: [Configure Default Variables during Game Server install](https://github.com/Robomikel/Steam-Server-Manager/wiki/Configure-Default-Variables-during-Game-Server-install)  
 
@@ -56,4 +56,6 @@
 
 :pushpin: [install-ws command](https://github.com/Robomikel/Steam-Server-Manager/wiki/Install-Steam-Workshop-with-SSM) 
 
-:book: [Troubleshooting](https://github.com/Robomikel/Steam-Server-Manager/wiki/Troubleshooting) 
+:book: [Troubleshooting](https://github.com/Robomikel/Steam-Server-Manager/wiki/Troubleshooting)  
+
+:bulb: [log on as batch job](https://github.com/Robomikel/Steam-Server-Manager/wiki/log-on-as-batch-job)  
