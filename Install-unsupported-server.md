@@ -12,3 +12,6 @@ SSM will not create a launch script with the above method. Find another game in 
 If you used the above step you should have a launch script. You could technically build a launch script from scratch. There are some variables that have to be in launch script to perform some commands/functions. You can use an existing launch script as a template. Edit to match your folder paths and game config. 
 
 Finally, I have a [issue](https://github.com/Robomikel/Steam-Server-Manager/issues/25) open for these types of requests. Just let me know what game you would like to see and I will try to add it.
+
+Here is an example from Shoubi of the files that will need to be created or edited to add a game. Also, feel free to send a pull request. 
+https://github.com/SHOUBISHOCK/mcvnserver
