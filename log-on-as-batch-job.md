@@ -1,4 +1,4 @@
-**Related to these commands**    
+**Related to these commands but not required**    
 `./ssm install-monitor <serverFolder>` - Creates Scheduled Task to monitor server  
 `./ssm install-restart <serverFolder>` - create scheduled task to restart server daily.   
 `./ssm install-backup <serverFolder>` - create scheduled task to backup server daily.   
