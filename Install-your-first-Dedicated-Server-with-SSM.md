@@ -20,7 +20,7 @@ Now that you have SSM files downloaded, Extracted, and in PowerShell at the dire
      - it will ask if the login was successful. check last lines of output and verified "logged in OK" is present. Then press Y. Else retry.
      - SSM will notify if password is incorrect. read the output in the console. 
 
-3. **Add Argument?, -beta... or leave Blank for none:**   
+3. **Branch Arg: **   
    - There will be an opportunity to add an argument for beta branches during the install. Enter in the entire argument.  
 Example `-beta Experimental`    
 
