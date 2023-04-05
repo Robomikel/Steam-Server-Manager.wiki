@@ -48,6 +48,8 @@ check the root folder of the server and look for these files
 
 if you don't see these files, can try to copy them from another steam server.
 
+Also, another note with these dll's. I just found that they also need to be in the same folder as server exe. if the exe is in another folder copy from root to the folder with the server exe. you can use my get-procportbind function to verify the steam query port comes up after that.
+
 ----
 
 **Finding used Ports on Process/Server**   
