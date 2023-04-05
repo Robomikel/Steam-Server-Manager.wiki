@@ -6,13 +6,17 @@
 ```$global:systemdir       = "$serverdir"```   
 
 * SourceMod
-* MetaMod
+* MetaMod    
+   source and meta mod version can be changed in local_settings.ps1
 * Oxide
 * CSGO Get5
 * CSGO Pug
 * Steam Works
 * 7D2D Undead Legacy
-* Minecraft Forge
+* Minecraft Forge   
+   Forge version can be changed in ssm.ps1   
+   `# Forge`  
+   `$forgeversion = "1.16.4-35.1.4"`  
 
 > See update-mod for Rust Plugins updates. 
 
