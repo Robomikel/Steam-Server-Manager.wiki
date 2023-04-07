@@ -3,7 +3,7 @@ If you don't see the Dedicated server you wish to install. You can use or find t
 
 ```./ssm install customserver```   
 
-SSM will created a folder called `customserver`, It will prompt for APPID and place the files in this folder. It will NOT create a Start/Launch script and the commands will be unavailable. See below...    
+SSM will created a folder called `FolderName`, It will prompt for APPID and place the files in this folder. It will NOT create a Start/Launch script and the commands will be unavailable. See below...    
 
 **CREATING CUSTOM default-config**   
 SSM will not create a launch script with the above method.    
