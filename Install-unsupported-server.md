@@ -1,9 +1,9 @@
 **INSTALL CUSTOM SERVER FILES**   
-If you don't see the Dedicated server you wish to install. You can use or find the APP ID on Steamdb.info or Google "someGame Dedicated Server Steam App ID" and chose a unique FolderName when running the install. SSM will figure out its not a game on the list and ask for the APP ID to finish the install process.   
+If you don't see the Dedicated server you wish to install. You can use or find the APP ID on Steamdb.info or Google "someGame Dedicated Server Steam App ID" and chose a unique `customserver` when running the install. SSM will figure out its not a game on the list and ask for the APP ID to finish the install process.   
 
 ```./ssm install customserver```   
 
-SSM will created a folder called `FolderName`, It will prompt for APPID and place the files in this folder. It will NOT create a Start/Launch script and the commands will be unavailable. See below...    
+SSM will created a folder called `customserver`, It will prompt for APPID and place the files in this folder. It will NOT create a Start/Launch script and the commands will be unavailable. See below...    
 
 **CREATING CUSTOM default-config**   
 SSM will not create a launch script with the above method.    
