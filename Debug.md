@@ -1,0 +1,1 @@
+In Functions folder core_settings.ps1 there is a setting `$global:debuglog = off`. Change to `on` and any/only errors in PowerShell will print a ssm-Error-*_.log in the ssm folder.  
