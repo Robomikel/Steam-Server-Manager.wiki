@@ -58,4 +58,6 @@
 
 :book: [Troubleshooting](https://github.com/Robomikel/Steam-Server-Manager/wiki/Troubleshooting)  
 
+💡 [Debug](https://github.com/Robomikel/Steam-Server-Manager/wiki/Debug)
+
 :bulb: [log on as batch job](https://github.com/Robomikel/Steam-Server-Manager/wiki/log-on-as-batch-job)  
