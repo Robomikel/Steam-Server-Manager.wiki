@@ -7,7 +7,7 @@ SSM will created a folder called `customserver`, It will prompt for APPID and pl
 
 **CREATING CUSTOM default-config**   
 SSM will not create a launch script with the above method.    
-• Find another game in the .csv that uses the same engine (ie Unreal Engine 4).   
+• Find another game in the [serverlist.csv](https://github.com/Robomikel/Steam-Server-Manager/blob/master/data/serverlist.csv) that uses the same engine (ie Unreal Engine).   
 • Grab the [default-config](https://github.com/Robomikel/config-default) from the repo and use as template.   
 • Copy and save as new file name and Change the Function name as well.    
 • Then, edit it to fit your install.   
