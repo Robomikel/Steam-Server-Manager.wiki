@@ -13,6 +13,11 @@ This happens with the Portable Version NodeJS and PowerShell 7. Recommend NodeJS
     `#                               Use private IP for Query and mcrcon`  
     `$global:Useprivate              = "on" `   
 
+
+ Check if npm and gamedig can be executed from powershell. If using nodejs system installer. check by just running npm and gamdig from ps. if installed the portable version of nodejs. changed directory in powershell to nodejs folder in ssm and try to dot forward slash npm and gamedig     
+
+
+
 ----
 
 **Note: Moving Server Folder**   
