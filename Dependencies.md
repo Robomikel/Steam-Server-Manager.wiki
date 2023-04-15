@@ -1,6 +1,6 @@
 Technically SSM will install everything it needs. Although, if you would like to skip Downloading 7Zip, Nodejs, and Steam. 
  You can install these programs to avoid downloading the portable version.  
-  - 7zip x64 ( https://www.7-zip.org/download.html )  ( https://www.7-zip.org/a/7z1900-x64.exe )
+  - 7zip x64 ( https://www.7-zip.org/download.html )  ( Use newest version .exe on top )
      * SSM will look in Program Files to verify install
 
 > :exclamation: If using PowerShell 7 Recommend NodeJS 14.6.1 LTS program install and not using portable :exclamation:
