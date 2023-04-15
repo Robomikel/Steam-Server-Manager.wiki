@@ -5,7 +5,7 @@ Technically SSM will install everything it needs. Although, if you would like to
 
 > :exclamation: If using PowerShell 7 Recommend NodeJS 14.6.1 LTS program install and not using portable :exclamation:
   - Latesest NodeJS 12 LTS installer Release
-      ( https://nodejs.org/en/about/releases/ ) ( https://nodejs.org/download/release/v14.16.1/ )
+      ( https://nodejs.org/en/about/releases/ ) ( Use newest version 14.x.x )
      * SSM will look in Program Files to verify install
      * SSM will install gamedig if not installed
   - SteamCMD ( https://steamcdn-a.akamaihd.net/client/installer/steamcmd.zip )
