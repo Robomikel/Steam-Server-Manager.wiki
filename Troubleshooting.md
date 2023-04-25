@@ -1,5 +1,5 @@
 **PowerShell Error/Debug**    
-If you are getting a PowerShell error (red text in PowerShell) and the script is continuing not giving you a chance to read the error. You can use the debug setting. It will take any and all PowerShell related errors and write the to a separate ssm-Error-*.log file in the log folder. Some errors are natural due to some SSM checks and scripts. although, if you are having a specific issue you can start here. if you haven't got any useful information from SSM or the default SSM log.    
+If you are getting a PowerShell error (red text in PowerShell) and the script is continuing not giving you a chance to read the error. You can use the debug setting. It will take any and all PowerShell related errors and write the to a separate ssm-Error-*.log file in the log folder. Some errors are natural due to some SSM checks. although, if you are having a specific issue you can start here. if you haven't got any useful information from SSM or the default SSM log.    
 
 [wiki](https://github.com/Robomikel/Steam-Server-Manager/wiki/Debug)    
 
