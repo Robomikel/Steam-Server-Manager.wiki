@@ -45,8 +45,11 @@ OR
         This is because steamCMD output is being analyzed for Keywords like Success or Failed. After some time, you will see progress. 
         
 
-> if you clicked out of the console window during install. You may need to press `Enter` in the console window to refresh the console. 
-     f. If successful, you should see a notification and use the start command to start the server. 
+> if you clicked out of the console window during install. You may need to press `Enter` in the console window to refresh the console.    
+    
+
+ 3. C.    
+   If successful, you should see a notification and use the start command to start the server, If launch script is available     
 
 
 Depends on SteamCMD.exe. will be downloaded on first run
