@@ -33,6 +33,8 @@ To:
 `$global:bwd                         = "C:\Path\To\Backups"`   
 `#                                   Serverfiles Directory`   
 `$global:sfwd                   = "C:\Path\To\servers"`   
-`######################################################### ` 
+`######################################################### `    
+
+> works with nfs share as long as you sign into the share with file explore before hand
 
 
