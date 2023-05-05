@@ -4,7 +4,7 @@ Technically SSM will install everything it needs. Although, if you would like to
      * SSM will look in Program Files to verify install
 
 > :exclamation: If using PowerShell 7 Recommend NodeJS 14.6.1 LTS program install and not using portable :exclamation:
-  - Latesest NodeJS 12 LTS installer Release
+  - Latesest NodeJS 14 LTS installer Release
       ( https://nodejs.org/en/about/releases/ ) ( Use newest version 14.x.x for gamedig support )
      * SSM will look in Program Files to verify install
      * SSM will install gamedig if not installed
