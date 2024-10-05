@@ -9,7 +9,7 @@
 `./ntop`
 
 
-### Adding to Path
+### Adding to Path (Recommended)
 
 [Wiki](https://github.com/Robomikel/Steam-Server-Manager/wiki/Installing-SSM-to-PATH)   
 use Ntop from any directory   
