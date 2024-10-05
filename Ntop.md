@@ -1,0 +1,24 @@
+# Ntop
+
+### Downloading Ntop
+`./ssm install-ntop`
+
+### using Ntop
+
+`cd C:\Path\to\Steam-Server-Manager`   
+`./ntop`
+
+
+### Adding to Path
+
+[Wiki](https://github.com/Robomikel/Steam-Server-Manager/wiki/Installing-SSM-to-PATH)   
+use Ntop from any directory   
+`ntop`  
+
+![](https://imgur.com/t95jNIi)
+
+
+
+
+
+
