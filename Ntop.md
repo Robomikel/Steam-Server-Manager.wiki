@@ -1,4 +1,4 @@
-# Ntop
+``# Ntop
 
 ### Downloading Ntop
 `./ssm install-ntop`
@@ -15,7 +15,6 @@
 use Ntop from any directory   
 `ntop`  
 
-![preview](https://imgur.com/t95jNIi)
 
 
 
