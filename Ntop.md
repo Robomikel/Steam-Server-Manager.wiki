@@ -15,7 +15,7 @@
 use Ntop from any directory   
 `ntop`  
 
-![](https://imgur.com/t95jNIi)
+![preview](https://imgur.com/t95jNIi)
 
 
 
