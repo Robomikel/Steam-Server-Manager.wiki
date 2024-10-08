@@ -3,9 +3,9 @@ Technically SSM will install everything it needs. Although, if you would like to
   - 7zip x64 ( https://www.7-zip.org/download.html )  ( Use newest version .exe on top )
      * SSM will look in Program Files to verify install
 
-> :exclamation: If using PowerShell 7 Recommend NodeJS 14.6.1 LTS program install and not using portable :exclamation:
-  - Latesest NodeJS 14 LTS installer Release
-      ( https://nodejs.org/en/about/releases/ ) ( Use newest version 14.x.x for gamedig support )
+> :exclamation: If using PowerShell 7 Recommend NodeJS LTS program install and not using portable :exclamation:
+  - Latesest NodeJS LTS installer Release
+      ( https://nodejs.org/en/about/releases/ ) ( Use newest version with gamedig support )
      * SSM will look in Program Files to verify install
      * SSM will install gamedig if not installed
   - SteamCMD ( https://steamcdn-a.akamaihd.net/client/installer/steamcmd.zip )
