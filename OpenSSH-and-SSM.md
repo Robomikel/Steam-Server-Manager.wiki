@@ -37,9 +37,31 @@ https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.localac
 `New-LocalUser @params`     
 
 ## SSH Keys   
-https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh_keymanagement   
+https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh_keymanagement 
 
-## Changing Default shell to Powershell in OpenSSH   
+### Create User/Client Key   
+`ssh-keygen -t ecdsa`   
+
+### Get the public key file generated previously on your client
+`$authorizedKey = Get-Content -Path $env:USERPROFILE\.ssh\id_ecdsa.pub`   
+
+### Generate the PowerShell to be run remote that will copy the public key file generated previously on your client to the authorized_keys file on your server
+`$remotePowershell = "powershell New-Item -Force -ItemType Directory -Path $env:USERPROFILE\.ssh; Add-Content -Force -Path $env:USERPROFILE\.ssh\authorized_keys -Value '$authorizedKey'"`
+
+### Connect to your server and run the PowerShell using the $remotePowerShell variable
+`ssh username@domain1@contoso.com $remotePowershell`   
+
+### Get the public key file generated previously on your client(Admin)   
+`$authorizedKey = Get-Content -Path $env:USERPROFILE\.ssh\id_ecdsa.pub`   
+
+### Generate the PowerShell to be run remote that will copy the public key file generated previously on your client to the authorized_keys file on your server   
+`$remotePowershell = "powershell Add-Content -Force -Path $env:ProgramData\ssh\administrators_authorized_keys -Value '''$authorizedKey''';icacls.exe ""$env:ProgramData\ssh\administrators_authorized_keys"" /inheritance:r /grant ""Administrators:F"" /grant ""SYSTEM:F"""`   
+
+### Connect to your server and run the PowerShell using the $remotePowerShell variable
+ssh username@domain1@contoso.com $remotePowershell
+
+
+### Changing Default shell to Powershell in OpenSSH   
 https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh-server-configuration     
 `New-ItemProperty -Path "HKLM:\SOFTWARE\OpenSSH" -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force`    
 
