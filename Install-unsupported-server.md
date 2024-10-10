@@ -11,7 +11,7 @@ SSM will not create a launch script with the above method.
 • Grab the [default-config](https://github.com/Robomikel/config-default) from the repo and use as template.   
 • Copy and save as new filename(.ps1) and Change the Function name as well.    
 • Then, edit it to fit your install.   
-• Add the filename .ps1 and APPID to serverlist.csv and APPID and Function name to both functions in `check_appid.ps1` as well.   
+• Add the filename .ps1 and APPID to serverlist.csv. Add APPID and Function name to both functions in `check_appid.ps1` as well.   
 • Make sure the file is in the default-config folder.    
 • Then, run the install again and it should build the launch script for you.   
 > Here is an example from Shoubi of the files that will need to be created or edited to add a game. Also, feel free to send a pull request. 
