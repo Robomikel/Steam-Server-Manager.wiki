@@ -63,3 +63,5 @@
 💡 [Debug](https://github.com/Robomikel/Steam-Server-Manager/wiki/Debug)
 
 :bulb: [log on as batch job](https://github.com/Robomikel/Steam-Server-Manager/wiki/log-on-as-batch-job)  
+
+:bulb: [OpenSSH Notes](https://github.com/Robomikel/Steam-Server-Manager/wiki/OpenSSH-and-SSM)
