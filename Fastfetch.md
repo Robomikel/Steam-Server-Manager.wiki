@@ -7,4 +7,6 @@
 
 ### add to login
 append powershell profile    
-`fastfetch`
+`fastfetch`   
+
+https://github.com/fastfetch-cli/fastfetch
