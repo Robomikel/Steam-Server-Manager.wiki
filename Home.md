@@ -67,3 +67,5 @@
 :bulb: [OpenSSH Notes](https://github.com/Robomikel/Steam-Server-Manager/wiki/OpenSSH-and-SSM)
 
 :bulb: [vim](https://github.com/Robomikel/Steam-Server-Manager/wiki/VIM-%E2%80%90--screen%E2%80%90based-text-editor)
+
+:bulb: [fastfetch](https://github.com/Robomikel/Steam-Server-Manager/wiki/Fastfetch)
