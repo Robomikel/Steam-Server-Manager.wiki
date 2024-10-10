@@ -7,7 +7,7 @@ If you are getting a PowerShell error (red text in PowerShell) and the script is
 
 -----
 
-**Note: Query not working(PS7)**   
+**~Note: Query not working(PS7)~**   
 
 I noticed an intermittent issue with the query command on PowerShell 7. You may need to close the PS7 terminal and re-run the command to show output. 
 This happens with the Portable Version NodeJS and PowerShell 7. Recommend NodeJS 12 LTS system/program installer for PowerShell 7
@@ -16,7 +16,7 @@ This happens with the Portable Version NodeJS and PowerShell 7. Recommend NodeJS
 
 -----
 
-**Note: Query not working (PS5)**
+**Note: Query not working ~(PS5)~**
     Run `ssm query command` as a test. if everything seems correct and does not work.   
    you may try setting $useprivate to 'on' and test again.   
     `#                               Use private IP for Query and mcrcon`  
