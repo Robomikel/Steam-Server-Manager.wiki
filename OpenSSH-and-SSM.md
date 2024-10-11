@@ -25,7 +25,7 @@ https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh_
 
 
 
-## Local User "ssm"   
+## Local User "ssm"  (Recoment using ssm with non-admin account) 
 https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.localaccounts/new-localuser?view=powershell-5.1   
 `$Password = Read-Host -AsSecureString`   
 `$params = @{`   
@@ -69,14 +69,14 @@ https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh-
 * `C:\Program Files\PowerShell\7\pwsh.exe`   
 
 
-## Add User "ssm" to "log on as batch job"   
+## Add User "ssm" to "log on as batch job"   (For Using SSM monitor (run server in backround) with user account"
 `$username = "ssm"`   
 `$user = [wmiclass]"Win32_UserAccount.Name='$username'"`   
 `$sid = $user.SID`   
 `$securityPolicy = [wmiclass]"Win32_SecuritySetting.Name='SeBatchLogonRight'"`   
 `$securityPolicy.AddAccountRight($sid)`   
 
-## Add User "ssm" to NameSpace for Remote WMI Or Add to default "Remote Management Users"
+## Add User "ssm" to NameSpace for Remote WMI Or Add to default "Remote Management Users" (For using SSM commands with user account)
 
 https://github.com/microsoft/vscode-remote-release/issues/2648#issuecomment-1293832539   
  Create a new Local group  "remoteWMI"
