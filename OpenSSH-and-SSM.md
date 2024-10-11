@@ -76,11 +76,12 @@ https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh-
 `$securityPolicy = [wmiclass]"Win32_SecuritySetting.Name='SeBatchLogonRight'"`   
 `$securityPolicy.AddAccountRight($sid)`   
 
-## Add User "ssm" to NameSpace for Remote WMI   
+## Add User "ssm" to NameSpace for Remote WMI Or Add to default "Remote Management Users"
+
 https://github.com/microsoft/vscode-remote-release/issues/2648#issuecomment-1293832539   
- Create a new Local group   
+ Create a new Local group  "remoteWMI"
  Computer Managerment >  Services and Applications > Right click WMI Control and select Properties    
- Security tab and select the namespace you want to modify   
+ Security tab and select the namespace you want to modify 
 *    CIMV2   
 *    WMI   
 *    StandardCIMv2   
