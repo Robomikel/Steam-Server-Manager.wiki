@@ -58,7 +58,7 @@ https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh_
 `$remotePowershell = "powershell Add-Content -Force -Path $env:ProgramData\ssh\administrators_authorized_keys -Value '''$authorizedKey''';icacls.exe ""$env:ProgramData\ssh\administrators_authorized_keys"" /inheritance:r /grant ""Administrators:F"" /grant ""SYSTEM:F"""`   
 
 ### Connect to your server and run the PowerShell using the $remotePowerShell variable
-ssh username@domain1@contoso.com $remotePowershell
+`ssh username@domain1@contoso.com $remotePowershell`
 
 
 ### Changing Default shell to Powershell in OpenSSH   
