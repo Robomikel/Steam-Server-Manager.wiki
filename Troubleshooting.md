@@ -71,3 +71,7 @@ Also, another note with these dll's. I just found that they also need to be in t
 I have a function in core_functions.ps1 name "Get-ProcPortBind". You can find the running process for your server with Get-Process, Find the Process for the server. Then, use Get-ProcProtBind $ProcessName to show Network Ports the process/server is using. It will help troubleshooting in find what ports need to Port Forwarded/Open. Keep in Mind some Traffic is outgoing only and may not need to be allowed incoming.    
 
 ----
+
+
+**Exiting SSH stops process**   
+Windows does this normally and the closest work around I can come up with at the moment. Is to use the install monitor command and make sure to set it up to run in background. This will automatically start the process. stop command will disable the scheduled task. although, you can use Start-ScheduledTask and Enable-ScheduledTask. 
