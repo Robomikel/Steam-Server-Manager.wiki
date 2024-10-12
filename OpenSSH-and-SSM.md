@@ -90,7 +90,7 @@ https://github.com/microsoft/vscode-remote-release/issues/2648#issuecomment-1293
  Add the newly created group to the list and check the option Remote Enable    
  logout and login   
 
-OR Add-LocalGroupMember -Group "Remote Management Users" -Member "ssm"
+OR A`dd-LocalGroupMember -Group "Remote Management Users" -Member "ssm"`   
   
 ### Exiting SSH stops process
 Windows does this normally and the closet work around I can come up with at the moment. Is to use the install monitor command and make sure to set it up to run in background. This will automatically start the process. stop command will disable the scheduled task. although, you can use Start-ScheduledTask and Enable-ScheduledTask. 
