@@ -76,7 +76,7 @@ https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh-
 `$securityPolicy = [wmiclass]"Win32_SecuritySetting.Name='SeBatchLogonRight'"`   
 `$securityPolicy.AddAccountRight($sid)`   
 
-## Add User "ssm" to NameSpace for Remote WMI Or Add to default "Remote Management Users" (For using SSM WMI and CIM related commands with user account)
+## Add User "ssm" to NameSpace for Remote WMI Or Add to default "Remote Management Users" (For using SSM WMI and CIM related (details command) commands with user account)
 
 https://github.com/microsoft/vscode-remote-release/issues/2648#issuecomment-1293832539   
  Create a new Local group  "remoteWMI"
