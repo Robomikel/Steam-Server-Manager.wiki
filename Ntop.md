@@ -15,6 +15,8 @@
 use Ntop from any directory   
 `ntop`  
 
+works with OpenSSH. Doesn't work with PSRemoting. 
+
 ![Ntop](https://github.com/Robomikel/Steam-Server-Manager/blob/master/Ntop.png)
 
 
