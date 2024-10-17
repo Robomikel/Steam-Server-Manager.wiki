@@ -92,7 +92,8 @@ https://github.com/microsoft/vscode-remote-release/issues/2648#issuecomment-1293
 
 OR `Add-LocalGroupMember -Group "Remote Management Users" -Member "ssm"`   
   
-### Exiting SSH stops process
+
+## Exiting SSH stops process
 ~~Windows does this normally and the closet work around I can come up with at the moment. Is to use the install monitor command and make sure to set it up to run in background. This will automatically start the process. stop command will disable the scheduled task.~~ I found a fix, applied it last update.You can also use Start-ScheduledTask and Enable-ScheduledTask after ssm install-monitor command. be sure to install-monitor to run in background. Also, could use PSRemoting. which allows you exit without the cost of the process
 
 
