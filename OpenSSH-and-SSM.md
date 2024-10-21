@@ -25,7 +25,7 @@ https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh_
 
 
 
-## Local User "ssm"  (Recoment using ssm with non-admin account) 
+## Local User "ssm"  (Recommend using ssm with non-admin account) 
 https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.localaccounts/new-localuser?view=powershell-5.1   
 `$Password = Read-Host -AsSecureString`   
 `$params = @{`   
