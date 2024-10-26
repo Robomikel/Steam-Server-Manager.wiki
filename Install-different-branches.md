@@ -8,4 +8,4 @@ Enter App ID:  `294420`
 Then at the branch arg.    
 Enter branch arg: `-beta alpha20.7`   
 
-make sure to turn off 'update on start' in the config-local/local_settings.ps1 or it will automatically update the game on start. you can verify you got the right build id. in ssm when startig the server, there is a build id message. or you can check the .acf in the server folder `7d2dundead\steamapps\appmanifest_294420.acf` there is also a betakey section in the .acf that will show the arg you used. 
+❗ make sure to turn off 'update on start' in the config-local/local_settings.ps1 or it will automatically update the game on start. you can verify you got the right build id. in ssm when startig the server, there is a build id message. or you can check the .acf in the server folder `7d2dundead\steamapps\appmanifest_294420.acf` there is also a betakey section in the .acf that will show the arg you used. 
