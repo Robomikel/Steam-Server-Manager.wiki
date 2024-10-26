@@ -8,7 +8,7 @@
 
 :pushpin: [Installing/Upgrading SSM](https://github.com/Robomikel/Steam-Server-Manager/wiki/Installing-SSM)  
 
-:bulb: [Install different branches](https://github.com/Robomikel/Steam-Server-Manager/wiki/Install-different-branches)
+:bulb: [Install different branches [optional]](https://github.com/Robomikel/Steam-Server-Manager/wiki/Install-different-branches)
 
 :bulb: [Installing SSM to PATH [optional] ](https://github.com/Robomikel/Steam-Server-Manager/wiki/Installing-SSM-to-PATH)  
 
