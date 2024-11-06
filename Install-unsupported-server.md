@@ -22,4 +22,4 @@ SSM will not create a launch script with the above method.
 **CREATING CUSTOM launch script**   
 If you used the above step you should have a launch script. You could technically build a launch script from scratch. There are some variables that have to be in launch script to perform some commands/functions. You can use an existing launch script as a template or create one and edit to match your folder paths and game config. Add variables like `${servername} = "customserver"`, `${port} = "27015"` etc... You can get a full list from an example in [default-config](https://github.com/Robomikel/config-default) save as Filename `Variables-<ServerFolderName>.ps1`
 
-Finally, I have a [issue](https://github.com/Robomikel/Steam-Server-Manager/issues/25) open for these types of requests. Just let me know what game you would like to see and I will try to add it.
+Finally, I have a [discussion](https://github.com/Robomikel/Steam-Server-Manager/discussions/206) open for these types of requests. Just let me know what game you would like to see and I will try to add it.
